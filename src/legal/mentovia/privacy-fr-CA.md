@@ -1,6 +1,6 @@
 # Politique de confidentialité de Mentovia
 
-**Dernière mise à jour :** [date de lancement] · Version 2026-11-23.2
+**Dernière mise à jour :** [date de lancement] · Version 2026-12-05.1
 
 ## 1. En bref
 
@@ -157,7 +157,7 @@ Notre serveur, notre base de données et nos fichiers se trouvent aux **États-U
 
 Les requêtes à l'IA de Google (Vertex AI, Gemini) utilisent le point d'accès **mondial** de Google : Google peut traiter une requête dans n'importe lequel des emplacements de ses centres de données, aux États-Unis ou ailleurs, et ne l'y stocke pas pour nous. Anthropic et ElevenLabs sont des entreprises américaines; elles traitent les requêtes selon leurs propres conditions, qui peuvent comprendre des emplacements à l'extérieur des États-Unis.
 
-Si vous vivez au Canada, au Mexique ou en Colombie, vos renseignements sont transférés aux États-Unis et, pour le traitement par l'IA, possiblement dans d'autres pays; nous les protégeons au moyen des mesures de protection décrites dans la présente politique et dans nos contrats avec nos fournisseurs. Les renseignements se trouvant dans un autre pays peuvent être accessibles aux tribunaux et aux autorités de ce pays en vertu de ses lois.
+Si vous vivez au Canada, au Mexique, en Colombie ou au Brésil, vos renseignements sont transférés aux États-Unis et, pour le traitement par l'IA, possiblement dans d'autres pays; nous les protégeons au moyen des mesures de protection décrites dans la présente politique et dans nos contrats avec nos fournisseurs. Les renseignements se trouvant dans un autre pays peuvent être accessibles aux tribunaux et aux autorités de ce pays en vertu de ses lois. Pour le Brésil, il s'agit d'un transfert international au sens de la LGPD (art. 33), effectué au moyen de garanties contractuelles prévues dans nos ententes avec nos fournisseurs; les règles de l'ANPD pour ces transferts figurent dans la Résolution 19/2024.
 
 ## 8. Vos droits et vos choix
 
@@ -182,6 +182,7 @@ Nous répondons dans le délai prévu par la loi (normalement 30 jours, ou 20 jo
 - **Canada :** les droits prévus par la LPRPDE et, au **Québec**, par la Loi 25 et la Loi sur la protection des renseignements personnels dans le secteur privé (y compris le droit de faire cesser la diffusion des renseignements vous concernant). Vous pouvez porter plainte auprès du Commissariat à la protection de la vie privée du Canada ou, au Québec, auprès de la Commission d'accès à l'information.
 - **Mexique :** vos **droits ARCO** (accès, rectification, annulation, opposition) en vertu de la Ley Federal de Protección de Datos Personales en Posesión de los Particulares. La présente politique constitue notre *aviso de privacidad*. Vous pouvez porter plainte auprès de la Secretaría Anticorrupción y Buen Gobierno, l'autorité qui a remplacé l'INAI en 2025.
 - **Colombie :** vos droits en vertu de la Ley 1581 de 2012 (*habeas data*) : connaître, mettre à jour, rectifier et supprimer vos données, révoquer votre autorisation et porter plainte auprès de la Superintendencia de Industria y Comercio. Nous traitons les données des élèves seulement avec l'autorisation du parent ou du représentant légal et toujours dans l'intérêt supérieur de l'élève, en tenant compte de son opinion.
+- **Brésil :** vos droits en vertu de la LGPD (Lei Geral de Proteção de Dados, art. 18) : obtenir la confirmation que nous traitons vos données, y accéder et les corriger, demander l'anonymisation, le blocage ou la suppression des données inutiles ou excessives, la portabilité, savoir avec qui nous les communiquons, retirer votre consentement et, s'il y a lieu, demander la révision des décisions prises uniquement par un traitement automatisé (art. 20). Vous pouvez porter plainte auprès de l'Autoridade Nacional de Proteção de Dados (ANPD). Notre responsable (*encarregado*) est la personne-ressource en matière de confidentialité nommée à la section 2. Nous traitons les données des élèves seulement dans l'intérêt supérieur de l'élève (art. 14), avec le consentement de l'adulte qui configure l'application, comme le décrit la section 3. Mentovia n'a aucune publicité, aucun profilage publicitaire, aucun compte, et rien n'y est public; le partage des exercices qui ont posé problème à Mentovia reste désactivé tant qu'un adulte ne l'active pas.
 
 ## 9. Sécurité
 

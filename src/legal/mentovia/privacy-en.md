@@ -1,6 +1,6 @@
 # Mentovia Privacy Policy
 
-**Last updated:** [launch date] · Version 2026-11-23.2
+**Last updated:** [launch date] · Version 2026-12-05.1
 
 ## 1. The short version
 
@@ -157,7 +157,7 @@ Our server, database and files are in the **United States**.
 
 Requests to Google's AI (Vertex AI, Gemini) use Google's **global** endpoint: Google may process a request in any of its data-center locations, inside or outside the United States, and does not store it there for us. Anthropic and ElevenLabs are US companies; they process requests under their own terms, which may include locations outside the United States.
 
-If you live in Canada, Mexico or Colombia, your information is transferred to the United States and, for AI processing, possibly to other countries; we protect it with the safeguards described here and in our contracts with providers. Information in another country may be accessible to that country's courts and authorities under its law.
+If you live in Canada, Mexico, Colombia or Brazil, your information is transferred to the United States and, for AI processing, possibly to other countries; we protect it with the safeguards described here and in our contracts with providers. Information in another country may be accessible to that country's courts and authorities under its law. For Brazil, this is an international transfer under the LGPD (art. 33), made with contractual safeguards in our agreements with providers; the ANPD's rules for these transfers are in Resolution 19/2024.
 
 ## 8. Your rights and choices
 
@@ -182,6 +182,7 @@ We answer within the time the law requires (normally 30 days, or 20 days in Mexi
 - **Canada:** rights under PIPEDA, and in **Quebec**, Law 25 (including the right to have information about you no longer distributed). You can complain to the Office of the Privacy Commissioner of Canada or, in Quebec, the Commission d'accès à l'information.
 - **Mexico:** your **ARCO rights** (access, rectification, cancellation, opposition) under the Federal Law on Protection of Personal Data Held by Private Parties. This policy is our *aviso de privacidad*. You can complain to the Secretaría Anticorrupción y Buen Gobierno, the authority that replaced the INAI in 2025.
 - **Colombia:** your rights under Law 1581 of 2012 (*habeas data*): to know, update, correct and delete your data, to revoke authorization, and to complain to the Superintendencia de Industria y Comercio. We process students' data only with the authorization of the parent or legal representative and always in the student's best interest, taking the student's opinion into account.
+- **Brazil:** your rights under the LGPD (Lei Geral de Proteção de Dados, art. 18): to confirm that we process your data, to access and correct it, to have unnecessary or excessive data anonymized, blocked or deleted, portability, to know who we share it with, to revoke consent and, where it applies, to ask for a review of decisions made only by automated processing (art. 20). You can complain to the Autoridade Nacional de Proteção de Dados (ANPD). Our person in charge (*encarregado*) is the privacy contact in section 2. We process students' data only in the student's best interest (art. 14), with the consent of the adult who sets up the app, as described in section 3. Mentovia has no advertising, no profiling for ads, no accounts and nothing public, and sharing exercises Mentovia had trouble with stays off until an adult turns it on.
 
 ## 9. Security
 

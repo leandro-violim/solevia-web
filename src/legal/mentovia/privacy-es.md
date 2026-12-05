@@ -1,6 +1,6 @@
 # Política de privacidad de Mentovia
 
-**Última actualización:** [fecha de lanzamiento] · Versión 2026-11-23.2
+**Última actualización:** [fecha de lanzamiento] · Versión 2026-12-05.1
 
 ## 1. En resumen
 
@@ -157,7 +157,7 @@ Nuestro servidor, nuestra base de datos y nuestros archivos están en los **Esta
 
 Las solicitudes a la inteligencia artificial de Google (Vertex AI, Gemini) usan el punto de conexión **global** de Google: Google puede tratar una solicitud en cualquiera de las ubicaciones de sus centros de datos, dentro o fuera de los Estados Unidos, y no la almacena allí para nosotros. Anthropic y ElevenLabs son empresas de EE. UU.; tratan las solicitudes conforme a sus propios términos, que pueden incluir ubicaciones fuera de los Estados Unidos.
 
-Si usted vive en Canadá, México o Colombia, su información se transfiere a los Estados Unidos y, para el tratamiento con inteligencia artificial, posiblemente a otros países; la protegemos con las salvaguardas que se describen aquí y en nuestros contratos con los proveedores. La información que se encuentra en otro país puede ser accesible para los tribunales y las autoridades de ese país conforme a su ley.
+Si usted vive en Canadá, México, Colombia o Brasil, su información se transfiere a los Estados Unidos y, para el tratamiento con inteligencia artificial, posiblemente a otros países; la protegemos con las salvaguardas que se describen aquí y en nuestros contratos con los proveedores. La información que se encuentra en otro país puede ser accesible para los tribunales y las autoridades de ese país conforme a su ley. Para Brasil, se trata de una transferencia internacional conforme a la LGPD (art. 33), que hacemos con salvaguardas contractuales en nuestros acuerdos con los proveedores; las reglas de la ANPD para estas transferencias están en la Resolución 19/2024.
 
 ## 8. Sus derechos y opciones
 
@@ -182,6 +182,7 @@ Respondemos dentro del plazo que exige la ley (normalmente 30 días, o 20 días 
 - **Canadá:** los derechos previstos en PIPEDA y, en **Quebec**, en la Ley 25 (incluido el derecho a que la información sobre usted deje de difundirse). Puede presentar una queja ante la Oficina del Comisionado de Privacidad de Canadá o, en Quebec, ante la Commission d'accès à l'information.
 - **México:** sus **derechos ARCO** (acceso, rectificación, cancelación y oposición) conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares. Esta política constituye nuestro *aviso de privacidad*. Puede presentar una queja ante la Secretaría Anticorrupción y Buen Gobierno, la autoridad que sustituyó al INAI en 2025.
 - **Colombia:** sus derechos conforme a la Ley 1581 de 2012 (*habeas data*): conocer, actualizar, rectificar y suprimir sus datos, revocar la autorización y presentar quejas ante la Superintendencia de Industria y Comercio. Tratamos los datos de los estudiantes solo con la autorización del padre, la madre o el representante legal y siempre en el interés superior del estudiante, teniendo en cuenta su opinión.
+- **Brasil:** sus derechos conforme a la LGPD (Lei Geral de Proteção de Dados, art. 18): confirmar que tratamos sus datos, acceder a ellos y corregirlos, pedir la anonimización, el bloqueo o la eliminación de datos innecesarios o excesivos, la portabilidad, saber con quién los compartimos, revocar el consentimiento y, cuando corresponda, pedir la revisión de decisiones tomadas solo con tratamiento automatizado (art. 20). Puede presentar quejas ante la Autoridade Nacional de Proteção de Dados (ANPD). Nuestra persona a cargo (*encarregado*) es el contacto de privacidad de la sección 2. Tratamos los datos de los estudiantes solo en el interés superior del estudiante (art. 14), con el consentimiento del adulto que configura la aplicación, como se describe en la sección 3. Mentovia no tiene publicidad, ni perfiles para anuncios, ni cuentas, y nada es público; compartir los ejercicios con los que Mentovia tuvo problemas queda desactivado hasta que un adulto lo active.
 
 ## 9. Seguridad
 
