@@ -1,14 +1,15 @@
 # Política de Privacidade do Mentovia
 
-**Última atualização:** [data de lançamento] · Versão 2026-12-05.1
+**Última atualização:** 11 de dezembro de 2026 · Versão 2026-12-09
 
 ## 1. Em resumo
 
 | | Mentovia |
 |---|---|
-| Para quem é | Pais e alunos a partir de 13 anos. Alunos mais novos usam o Mentovia com a ajuda do pai ou da mãe. O pai ou a mãe instala o app, e um adulto (18+) inicia a assinatura ou o teste grátis. |
+| Para quem é | Pais e alunos a partir de 13 anos. Alunos mais novos usam o Mentovia com a ajuda do pai ou da mãe. O pai ou a mãe instala o app, e um adulto (18+) inicia a assinatura ou o teste grátis. Em alguns lugares, a loja de apps informa ao Mentovia a faixa de idade da conta deste aparelho (por exemplo, menos de 18, ou 18 ou mais). Usamos essa informação só no aparelho, para decidir se o pai ou a mãe precisa aprovar, e não a guardamos, não a enviamos aos nossos servidores nem a usamos para mais nada. |
 | Contas | **Nenhuma.** Sem cadastro, sem e-mail, sem senha, sem login com Apple ou Google. O app cria um ID de instalação aleatório, e é a compra na loja que restaura uma assinatura. |
 | Fotos da lição de casa | Enviadas ao nosso servidor e aos nossos provedores de IA só para ler a página e ensiná-la. **Nunca guardamos a foto inteira.** Pequenos recortes das **imagens impressas** da página podem ser guardados por até 30 dias para ajudar com a mesma página. Para verificar e melhorar o ensino, uma cópia de cada exercício que a Professora Pluma ensina, com as respostas do aluno, é guardada de forma privada por até 60 dias (veja "Cópias de revisão"). Se um adulto escolher, um exercício em que o Mentovia teve dificuldade também é guardado de forma privada por 60 dias para corrigi-lo (veja "Exercícios que um adulto escolhe compartilhar"). Um PDF ou arquivo de imagem que você importa é tratado da mesma forma: o celular transforma cada página do PDF em uma imagem, e só essas imagens são enviadas, uma página por vez. O arquivo em si nunca é enviado nem guardado. |
+| Páginas de livros compartilhadas | Quando uma página impressa já foi lida uma vez, o texto impresso dela, as aulas feitas a partir dela e o áudio da Professora Pluma para essa página podem ser reutilizados para outras famílias que fotografarem a mesma página. Nunca a foto, o que o aluno escreveu ou um nome, e nada disso fica ligado à sua família (veja "Páginas de livros didáticos compartilhadas"). |
 | Nome na página | A linha onde o aluno escreve o nome é coberta no celular e coberta de novo no nosso servidor. |
 | Perfil do aluno | Primeiro nome ou apelido, ano escolar e matérias **ficam guardados neste aparelho**. O ano escolar é informado pela família, ou deduzido pelo Mentovia a partir das páginas da lição quando nenhum ano está definido. O nome e as matérias nunca são enviados para nós; o ano escolar vai junto com um pedido de aula para que a aula seja adequada. |
 | Anúncios | **Nenhum.** Sem publicidade, sem rastreamento de anúncios, sem IDs de publicidade. |
@@ -30,9 +31,21 @@ O Mentovia é oferecido pela **Sole Via Entertainment LLC**, Miami, Flórida, EU
 - **Não coletamos, de forma consciente, informações pessoais diretamente de menores de 13 anos.** Se soubermos que isso aconteceu, apagamos as informações. Escreva para **privacy@solevia.app**.
 - **Um adulto inicia a assinatura.** Na tela de planos, um adulto marca "Tenho 18 anos ou mais e sou eu quem paga." antes que a tela de compra ou de teste grátis da App Store ou do Google Play possa abrir. A leitura das lições só funciona dentro desse teste ou dessa assinatura da loja.
 - **Não há contas.** O Mentovia não pede endereço de e-mail, senha nem login, nem do pai ou da mãe, nem do aluno.
+- **Aviso aos pais.** Antes da primeira foto, a configuração mostra ao pai ou à mãe um aviso curto, em palavras simples: a foto da lição de casa vai para os nossos provedores de IA para criar as aulas (o Google e a Anthropic leem a página; a ElevenLabs recebe só o texto da aula, para criar a voz da Professora Pluma); nunca guardamos a foto inteira, e uma cópia de cada exercício ensinado com as respostas do aluno, sem nome nem ID, fica guardada em particular por até 60 dias para conferir o ensino; um exercício que um adulto escolhe compartilhar fica guardado por 60 dias; o ID de instalação é usado só para os limites do plano, para evitar abusos e para o Apagar tudo; o texto impresso de uma página pode ser reutilizado para outras famílias; e como apagar tudo.
 - Um adulto configura os perfis dos alunos no celular. Durante a configuração, a tela da câmera explica que as fotos da lição de casa são enviadas aos nossos provedores de IA para criar as aulas, e tocar em **Permitir câmera** é a concordância com isso. O resumo de domingo fica desligado até ser ativado em Configurações. O app não verifica quem responde, então um adulto deve fazer a configuração. As duas coisas podem ser mudadas depois em Configurações, e desligar uma opção interrompe esse uso a partir daquele momento (com as fotos da lição de casa desligadas, o Mentovia não consegue ler páginas).
 - Exercícios em que o Mentovia teve dificuldade só são compartilhados conosco automaticamente se "Compartilhar exercícios em que o Mentovia teve dificuldade" estiver ativado. Um adulto responde isso durante a configuração inicial e pode mudar em Configurações → Preferências → Privacidade.
 - O Mentovia é para famílias. Escolas e professores não devem enviar páginas de alunos pelo Mentovia.
+
+### Alunos com menos de 13 anos (COPPA)
+
+O Mentovia foi feito para pais e para alunos a partir de 13 anos, e alunos mais novos podem usá-lo com a ajuda do pai ou da mãe. Para esses alunos mais novos, é assim que o Mentovia segue a lei dos EUA de proteção da privacidade de crianças na internet (COPPA):
+
+- **O pai ou a mãe configura e paga.** O pai ou a mãe instala o Mentovia e configura os perfis dos alunos, e um adulto (18+) inicia o teste ou a assinatura da App Store ou do Google Play. A leitura da lição de casa só funciona depois disso.
+- **O pai ou a mãe vê o aviso primeiro.** O aviso aos pais descrito acima aparece antes da primeira foto, e tocar em **Permitir câmera** depois dele é a concordância do pai ou da mãe. Esta política é o aviso completo, e o app tem um link para ela.
+- **Só o necessário.** Coletamos só o necessário para ler a página e ensiná-la (seção 4). Não há contas, anúncios, nada público nem chat com outros usuários, e nunca vendemos as informações dos alunos.
+- **Guarda.** A foto inteira nunca é guardada. Todo o resto é apagado nos prazos da seção 10, de acordo com a nossa política escrita de retenção de dados.
+- **Exclusão.** O pai ou a mãe pode apagar as informações de um aluno a qualquer momento: remover o aluno no celular, ou usar **Apagar tudo** em Configurações, que também apaga os dados desta instalação no nosso servidor (seção 8). Dúvidas: **privacy@solevia.app**.
+- **Programa de segurança.** Mantemos um programa escrito de segurança da informação para as informações que temos sobre os alunos: uma pessoa responsável designada, uma revisão anual de riscos, proteções para os nossos sistemas e os nossos provedores, e uma verificação antes de cada versão (seção 9).
 
 ## 4. O que coletamos
 
@@ -52,14 +65,14 @@ O Mentovia é oferecido pela **Sole Via Entertainment LLC**, Miami, Flórida, EU
 | Informação | Por quê | Por quanto tempo guardamos |
 |---|---|---|
 | **Perfil do aluno:** primeiro nome ou apelido, ano escolar (informado pela família, ou deduzido das páginas da lição quando nenhum está definido), as matérias em que o aluno quer ajuda. **Fica guardado neste aparelho.** | Para configurar o perfil e ensinar no nível certo | No aparelho até o aluno ser removido, **Apagar tudo** ser usado ou o app ser removido. O nome e as matérias nunca são enviados. O ano escolar pode ser enviado com um pedido de aula, e uma faixa de anos escolares (por exemplo "3º ao 5º ano") com um 👍/👎 em uma aula |
-| Progresso guardado no aparelho: histórico de aulas, prêmios e roupas, a semana de prática, as páginas limpas das últimas 5 aulas, uma aula em andamento, frases de elogio que um adulto gravou | Para que o aluno veja os prêmios, continue uma aula e revise aulas recentes | No aparelho, como acima |
+| Progresso guardado no aparelho: histórico de aulas, prêmios e roupas, a semana de prática, as páginas limpas das últimas 5 aulas, uma aula em andamento | Para que o aluno veja os prêmios, continue uma aula e revise aulas recentes | No aparelho, como acima |
 | **Fotos da lição de casa** | Para ler a página e ensiná-la | **Nunca guardamos a foto inteira.** Ela fica na memória enquanto a resposta é preparada e depois é descartada. Veja em "Páginas de livros didáticos compartilhadas" as partes impressas que podem ser guardadas |
 | O texto do exercício lido da foto, a explicação e os exercícios de prática | Para mostrar a aula | No aparelho, como acima. No nosso servidor, só como descrito em "Páginas de livros didáticos compartilhadas" e "Cópias de revisão" |
 | **Respostas digitadas** (por exemplo, uma frase ou uma história que o aluno digita) | Para verificar uma resposta que o app não consegue verificar sozinho | Enviadas aos nossos provedores de IA para a verificação; não são guardadas por nós |
 | **Memória do método de ensino:** para cada tipo de exercício, o nome do método de ensino mostrado por último (por exemplo, contar para trás de dez em dez). **Fica guardada neste aparelho.** Não contém respostas, fotos nem nomes | Para que a Professora Pluma continue ensinando do jeito que o aluno já conhece. Só o nome do método é enviado dentro de um pedido de aula | No aparelho, como acima |
 | **Resumo semanal** (só se um adulto o ativar em Configurações): uma notificação que o app agenda neste aparelho todo domingo à noite. **Montado e mostrado no aparelho; nada sobre ele é enviado para nós** | Para manter o pai ou a mãe informado | No aparelho; desative em Configurações |
 
-"Fica guardado neste aparelho" significa que o app não envia isso para nós. Se o seu celular faz os próprios backups (por exemplo, um backup do aparelho ou a transferência para um celular novo), os dados do app podem ser incluídos neles, conforme as suas configurações da Apple ou do Google.
+"Fica guardado neste aparelho" significa que o app não envia isso para nós. No Android, os dados do app ficam fora dos backups do aparelho e da transferência para um celular novo. No iPhone, o seu próprio backup do iCloud ou do computador pode incluir os dados do app, conforme as suas configurações da Apple.
 
 ### O nome na página
 
@@ -157,7 +170,7 @@ Nosso servidor, banco de dados e arquivos ficam nos **Estados Unidos**.
 
 Os pedidos à IA do Google (Vertex AI, Gemini) usam o endpoint **global** do Google: o Google pode tratar um pedido em qualquer um dos seus data centers, dentro ou fora dos Estados Unidos, e não o armazena lá para nós. A Anthropic e a ElevenLabs são empresas dos EUA; elas tratam os pedidos sob os seus próprios termos, o que pode incluir locais fora dos Estados Unidos.
 
-Se você mora no Canadá, no México, na Colômbia ou no Brasil, suas informações são transferidas para os Estados Unidos e, para o processamento por IA, possivelmente para outros países; nós as protegemos com as salvaguardas descritas aqui e nos nossos contratos com os prestadores. Informações em outro país podem ser acessadas pelos tribunais e pelas autoridades desse país, conforme a lei dele. Para o Brasil, esta é uma transferência internacional nos termos da LGPD (art. 33), feita com salvaguardas contratuais nos nossos acordos com os prestadores; as regras da ANPD para essas transferências estão na Resolução 19/2024.
+Se você mora no Canadá, no México, na Colômbia, na Guatemala, em Honduras, em El Salvador, na Nicarágua, na Costa Rica, no Panamá, na República Dominicana, no Equador, na Bolívia, no Paraguai ou no Brasil, suas informações são transferidas para os Estados Unidos e, para o processamento por IA, possivelmente para outros países; nós as protegemos com as salvaguardas descritas aqui e nos nossos contratos com os prestadores. Informações em outro país podem ser acessadas pelos tribunais e pelas autoridades desse país, conforme a lei dele. Para o Brasil, esta é uma transferência internacional nos termos da LGPD (art. 33), feita com salvaguardas contratuais nos nossos acordos com os prestadores; as regras da ANPD para essas transferências estão na Resolução 19/2024.
 
 ## 8. Seus direitos e escolhas
 
@@ -183,6 +196,7 @@ Respondemos dentro do prazo exigido pela lei (normalmente 30 dias, ou 20 dias no
 - **México:** seus **direitos ARCO** (acesso, retificação, cancelamento, oposição) previstos na Lei Federal de Proteção de Dados Pessoais em Posse de Particulares. Esta política é o nosso *aviso de privacidad*. Você pode reclamar à Secretaría Anticorrupción y Buen Gobierno, a autoridade que substituiu o INAI em 2025.
 - **Colômbia:** seus direitos previstos na Lei 1581 de 2012 (*habeas data*): conhecer, atualizar, corrigir e apagar os seus dados, revogar a autorização e reclamar à Superintendencia de Industria y Comercio. Tratamos os dados dos alunos só com a autorização do pai, da mãe ou do representante legal e sempre no melhor interesse do aluno, levando em conta a opinião do aluno.
 - **Brasil:** seus direitos pela LGPD (Lei Geral de Proteção de Dados, art. 18): confirmar que tratamos os seus dados, acessá-los e corrigi-los, pedir a anonimização, o bloqueio ou a eliminação de dados desnecessários ou excessivos, a portabilidade, saber com quem os compartilhamos, revogar o consentimento e, quando se aplicar, pedir a revisão de decisões tomadas só por tratamento automatizado (art. 20). Você pode reclamar à Autoridade Nacional de Proteção de Dados (ANPD). O nosso encarregado é o contato de privacidade da seção 2. Tratamos os dados dos alunos só no melhor interesse do aluno (art. 14), com o consentimento do adulto que configura o app, como descrito na seção 3. O Mentovia não tem publicidade, nem perfilamento para anúncios, nem contas, e nada é público; o compartilhamento de exercícios em que o Mentovia teve dificuldade fica desligado até um adulto ativá-lo.
+- **Guatemala, Honduras, El Salvador, Nicarágua, Costa Rica, Panamá, República Dominicana, Equador, Bolívia e Paraguai:** você tem os direitos que a lei de proteção de dados do seu país dá, por exemplo saber quais informações temos sobre você e corrigi-las ou apagá-las, e pode reclamar à autoridade de proteção de dados do seu país, se houver uma. Escreva para **privacy@solevia.app**; para os dados no celular e no nosso servidor, **Apagar tudo** é o caminho mais rápido.
 
 ## 9. Segurança
 

@@ -350,4 +350,36 @@
     <xhtml:link rel="alternate" hreflang="fr-CA" href="https://solevia.app/fr/privacy/mentovia/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://solevia.app/privacy/mentovia/"/>
   </url>
+  <url>
+    <loc>https://solevia.app/terms/mentovia/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://solevia.app/terms/mentovia/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://solevia.app/pt/terms/mentovia/"/>
+    <xhtml:link rel="alternate" hreflang="es-419" href="https://solevia.app/es/terms/mentovia/"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://solevia.app/fr/terms/mentovia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://solevia.app/terms/mentovia/"/>
+  </url>
+  <url>
+    <loc>https://solevia.app/pt/terms/mentovia/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://solevia.app/terms/mentovia/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://solevia.app/pt/terms/mentovia/"/>
+    <xhtml:link rel="alternate" hreflang="es-419" href="https://solevia.app/es/terms/mentovia/"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://solevia.app/fr/terms/mentovia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://solevia.app/terms/mentovia/"/>
+  </url>
+  <url>
+    <loc>https://solevia.app/es/terms/mentovia/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://solevia.app/terms/mentovia/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://solevia.app/pt/terms/mentovia/"/>
+    <xhtml:link rel="alternate" hreflang="es-419" href="https://solevia.app/es/terms/mentovia/"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://solevia.app/fr/terms/mentovia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://solevia.app/terms/mentovia/"/>
+  </url>
+  <url>
+    <loc>https://solevia.app/fr/terms/mentovia/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://solevia.app/terms/mentovia/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://solevia.app/pt/terms/mentovia/"/>
+    <xhtml:link rel="alternate" hreflang="es-419" href="https://solevia.app/es/terms/mentovia/"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://solevia.app/fr/terms/mentovia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://solevia.app/terms/mentovia/"/>
+  </url>
 </urlset>
