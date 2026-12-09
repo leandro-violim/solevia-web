@@ -126,7 +126,7 @@ When a page has an exercise Mentovia can't teach yet, the app sends us a short *
 | Counters: homework pages and voice lines used by this install and by this subscription | To apply plan limits and fair use |
 | **Diagnostic logs:** the steps of a scan or lesson (for example "page read", "voice failed"), timings, costs and error codes, with no homework text, photo or name | To find and fix failures faster |
 | **Anonymous install count:** once, on the first open after Mentovia is installed: the store (App Store, Google Play or web), the store country, the app version and the app language. A reinstall counts again. No ID, name, photo or answer is included, and we keep only daily totals | To count installs the same day, in totals |
-| **Anonymous taps**, for example whether a photo tip was shown. **Off in the released app today**; on only in test builds. No ID, name, photo or answer is included | To count which features help, in totals |
+| **Anonymous taps**, for example whether a photo tip was shown, whether an exercise was right on the first try, or whether Show me how was played to the end. **On in the app.** No ID, name, photo or answer is included. We keep only the day of each tap, never the time or who sent it, and count them in totals | To count which features help, in totals |
 
 **We do not collect:** precise location, contacts, advertising IDs, face or voice prints, or browsing on other apps or sites. We don't use advertising or social-media trackers, third-party analytics tools, advertising cookies or session recording. The camera, the photo picker and the file picker are used only when you take a homework photo or choose a homework photo or file.
 
