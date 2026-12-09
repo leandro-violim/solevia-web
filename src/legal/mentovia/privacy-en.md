@@ -1,14 +1,15 @@
 # Mentovia Privacy Policy
 
-**Last updated:** [launch date] · Version 2026-12-05.1
+**Last updated:** December 11, 2026 · Version 2026-12-09
 
 ## 1. The short version
 
 | | Mentovia |
 |---|---|
-| Who it is for | Parents, and students aged 13 and over. Younger students use Mentovia with a parent's help. A parent installs the app and an adult (18+) starts the subscription or free trial. |
+| Who it is for | Parents, and students aged 13 and over. Younger students use Mentovia with a parent's help. A parent installs the app and an adult (18+) starts the subscription or free trial. In some places your app store tells Mentovia the age range of the account on this device (for example under 18, or 18 or older). We use it only on the device to decide whether a parent has to approve, and we don't store it, send it to our servers or use it for anything else. |
 | Accounts | **None.** No sign-up, no e-mail, no password, no Apple or Google sign-in. The app makes a random install ID, and the store purchase is what restores a subscription. |
 | Homework photos | Sent to our server and our AI providers only to read the page and teach it. **We never keep the full photo.** Small crops of the page's **printed pictures** may be kept for up to 30 days to help with the same page. To check and improve the tutoring, a copy of each exercise Ms. Pluma teaches, with the student's answers, is kept privately for up to 60 days (see "Review copies"). If a grown-up chooses, an exercise Mentovia had trouble with is also kept privately for 60 days to fix it (see "Exercises a grown-up chooses to share"). A PDF or picture file you import is handled the same way: the phone turns each PDF page into one picture, and only those pictures are sent, one page at a time. The file itself is never uploaded or kept. |
+| Shared textbook pages | When a printed page has been read once, its printed text, the lessons made from it and Ms. Pluma's audio for it may be reused for other families who photograph the same page. Never the photo, what the student wrote or a name, and nothing links it to your family (see "Shared textbook pages"). |
 | Name on the page | The line where the student writes a name is covered on the phone, and covered again on our server. |
 | Student profile | First name or nickname, grade and subjects are **kept on this device**. The grade is entered by the family, or worked out by Mentovia from the homework pages when no grade is set. The name and subjects are never sent to us; the grade goes with a lesson request so the lesson fits. |
 | Ads | **None.** No advertising, no ad tracking, no ad IDs. |
@@ -30,9 +31,21 @@ Mentovia is provided by **Sole Via Entertainment LLC**, Miami, Florida, USA ("we
 - **We don't knowingly collect personal information directly from children under 13.** If we learn that we have, we delete it. Write to **privacy@solevia.app**.
 - **An adult starts the subscription.** On the plans screen, an adult ticks "I am 18 or older and I am the one paying" before the App Store or Google Play purchase or free-trial sheet can open. Homework scanning works only inside that store trial or subscription.
 - **There are no accounts.** Mentovia does not ask for an e-mail address, a password or a sign-in, from a parent or from a student.
+- **Parent notice.** Before the first scan, the setup shows the parent a short notice in plain words: the homework photo goes to our AI providers to build the lessons (Google and Anthropic read the page; ElevenLabs receives only the lesson's text, to make Ms. Pluma's voice); we never keep the full photo, and a copy of each taught exercise with the student's answers, with no name or ID, is kept privately for up to 60 days to check the tutoring; an exercise a grown-up chooses to share is kept 60 days; the install ID is used only for plan limits, to stop abuse and for Delete everything; the printed text of a page can be reused for other families; and how to delete everything.
 - An adult sets up the student profiles on the phone. During setup, the camera screen explains that homework photos are sent to our AI providers to build the lessons, and tapping **Allow camera** is the agreement to that. The Sunday summary is off until it is turned on in Settings. The app doesn't check who answers, so an adult should do the setup. Both can be changed later in Settings, and turning a switch off stops that use from then on (with homework photos off, Mentovia can't scan pages).
 - Exercises Mentovia had trouble with are shared with us automatically only if "Share exercises Mentovia had trouble with" is turned on. An adult answers this during setup and can change it in Settings → Preferences → Privacy.
 - Mentovia is for families. Schools and teachers should not upload students' pages in Mentovia.
+
+### Students under 13 (COPPA)
+
+Mentovia is made for parents and for students aged 13 and over, and younger students may use it with a parent's help. For those younger students, this is how Mentovia follows the US Children's Online Privacy Protection Act (COPPA):
+
+- **The parent sets up and pays.** A parent installs Mentovia and sets up the student profiles, and an adult (18+) starts the App Store or Google Play trial or subscription. Homework scanning works only after that.
+- **The parent sees the notice first.** The parent notice described above is shown before the first scan, and tapping **Allow camera** after it is the parent's agreement. This policy is the full notice, and the app links to it.
+- **Only what is needed.** We collect only what is needed to read the page and teach it (section 4). There are no accounts, no ads, nothing public and no chat with other users, and we never sell students' information.
+- **Retention.** The full photo is never kept. Everything else is deleted on the schedule in section 10, under our written data-retention policy.
+- **Deletion.** A parent can delete a student's information at any time: remove the student on the phone, or use **Delete everything** in Settings, which also deletes this install's data on our server (section 8). Questions: **privacy@solevia.app**.
+- **Security program.** We keep a written information security program for the information we hold about students: a named person in charge, a yearly risk review, safeguards for our systems and our providers, and a check before each release (section 9).
 
 ## 4. What we collect
 
@@ -52,14 +65,14 @@ Mentovia is provided by **Sole Via Entertainment LLC**, Miami, Florida, USA ("we
 | Information | Why | How long we keep it |
 |---|---|---|
 | **Student profile:** first name or nickname, grade (entered by the family, or worked out from the homework pages when none is set), the subjects the student wants help with. **Kept on this device.** | To set up the profile and teach at the right level | On the device until the student is removed, **Delete everything** is used, or the app is removed. The name and subjects are never sent. The grade may be sent with a lesson request, and a grade band (for example "grades 3–5") with a 👍/👎 on a lesson |
-| Progress kept on the device: lesson history, prizes and outfits, the practice week, the clean pages of the last 5 lessons, a lesson in progress, praise lines a grown-up recorded | So the student can see prizes, continue a lesson and review recent lessons | On the device, as above |
+| Progress kept on the device: lesson history, prizes and outfits, the practice week, the clean pages of the last 5 lessons, a lesson in progress | So the student can see prizes, continue a lesson and review recent lessons | On the device, as above |
 | **Homework photos** | To read the page and teach it | **The full photo is never kept by us.** It is held in memory while the answer is made, then dropped. See "Shared textbook pages" for the printed parts that may be kept |
 | The exercise text read from the photo, the explanation and the practice exercises | To show the lesson | On the device, as above. On our server only as described under "Shared textbook pages" and "Review copies" |
 | **Typed answers** (for example a sentence or a story the student types) | To check an answer the app cannot check by itself | Sent to our AI providers for the check; not stored by us |
 | **Teaching-method memory:** for each kind of exercise, the name of the teaching method that was last shown (for example, counting back in tens). **Kept on this device.** It contains no answers, photos or names | So Ms. Pluma keeps teaching the way the student already knows. Only the method name is sent inside a lesson request | On the device, as above |
 | **Weekly summary** (only if a grown-up turns it on in Settings): a notification the app schedules on this device each Sunday evening. **Built and shown on the device; nothing about it is sent to us** | To keep the parent informed | On the device; turn it off in Settings |
 
-"Kept on this device" means the app does not send it to us. If your phone makes its own backups (for example a device backup or transfer to a new phone), the app's data may be included in them under your Apple or Google settings.
+"Kept on this device" means the app does not send it to us. On Android, the app's data is left out of device backups and transfers to a new phone. On iPhone, your own iCloud or computer backup may include the app's data, under your Apple settings.
 
 ### The name on the page
 
@@ -157,7 +170,7 @@ Our server, database and files are in the **United States**.
 
 Requests to Google's AI (Vertex AI, Gemini) use Google's **global** endpoint: Google may process a request in any of its data-center locations, inside or outside the United States, and does not store it there for us. Anthropic and ElevenLabs are US companies; they process requests under their own terms, which may include locations outside the United States.
 
-If you live in Canada, Mexico, Colombia or Brazil, your information is transferred to the United States and, for AI processing, possibly to other countries; we protect it with the safeguards described here and in our contracts with providers. Information in another country may be accessible to that country's courts and authorities under its law. For Brazil, this is an international transfer under the LGPD (art. 33), made with contractual safeguards in our agreements with providers; the ANPD's rules for these transfers are in Resolution 19/2024.
+If you live in Canada, Mexico, Colombia, Guatemala, Honduras, El Salvador, Nicaragua, Costa Rica, Panama, the Dominican Republic, Ecuador, Bolivia, Paraguay or Brazil, your information is transferred to the United States and, for AI processing, possibly to other countries; we protect it with the safeguards described here and in our contracts with providers. Information in another country may be accessible to that country's courts and authorities under its law. For Brazil, this is an international transfer under the LGPD (art. 33), made with contractual safeguards in our agreements with providers; the ANPD's rules for these transfers are in Resolution 19/2024.
 
 ## 8. Your rights and choices
 
@@ -183,6 +196,7 @@ We answer within the time the law requires (normally 30 days, or 20 days in Mexi
 - **Mexico:** your **ARCO rights** (access, rectification, cancellation, opposition) under the Federal Law on Protection of Personal Data Held by Private Parties. This policy is our *aviso de privacidad*. You can complain to the Secretaría Anticorrupción y Buen Gobierno, the authority that replaced the INAI in 2025.
 - **Colombia:** your rights under Law 1581 of 2012 (*habeas data*): to know, update, correct and delete your data, to revoke authorization, and to complain to the Superintendencia de Industria y Comercio. We process students' data only with the authorization of the parent or legal representative and always in the student's best interest, taking the student's opinion into account.
 - **Brazil:** your rights under the LGPD (Lei Geral de Proteção de Dados, art. 18): to confirm that we process your data, to access and correct it, to have unnecessary or excessive data anonymized, blocked or deleted, portability, to know who we share it with, to revoke consent and, where it applies, to ask for a review of decisions made only by automated processing (art. 20). You can complain to the Autoridade Nacional de Proteção de Dados (ANPD). Our person in charge (*encarregado*) is the privacy contact in section 2. We process students' data only in the student's best interest (art. 14), with the consent of the adult who sets up the app, as described in section 3. Mentovia has no advertising, no profiling for ads, no accounts and nothing public, and sharing exercises Mentovia had trouble with stays off until an adult turns it on.
+- **Guatemala, Honduras, El Salvador, Nicaragua, Costa Rica, Panama, the Dominican Republic, Ecuador, Bolivia and Paraguay:** you have the rights the data-protection law of your country gives you, for example to know what we hold about you and to correct or delete it, and you can complain to your country's data-protection authority where there is one. Write to **privacy@solevia.app**; for the data on the phone and on our server, **Delete everything** is the fastest way.
 
 ## 9. Security
 

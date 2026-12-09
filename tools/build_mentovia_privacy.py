@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
-"""Builds Mentovia's privacy pages from the app's own policy text (studio #1055).
+"""Builds Mentovia's privacy and terms pages from the app's own text (studio #1055, terms studio #1165).
 
-    python3 tools/build_mentovia_privacy.py
+    python3 tools/build_mentovia_privacy.py            # privacy + terms
+
+Terms: src/legal/mentovia/terms-*.md, same rule, written to terms/mentovia/ and the language folders.
 
 Source: src/legal/mentovia/privacy-{en,es,fr-CA,pt-BR}.md, byte-identical copies of
 solevia-apps apps/mentovia/src/lib/legal/privacy-*.md (branch claude/arali-mvp), which the app
@@ -13,24 +15,26 @@ Section 8 ("Your rights and choices") gets id="delete" (the store data-deletion 
 Python 3, no dependencies; handles only the Markdown the policy uses (headings, paragraphs,
 bullets, numbered lists, tables, **bold**, *italic*).
 """
-import html, pathlib, re
+import html, pathlib, re, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SRC = ROOT / "src" / "legal" / "mentovia"
 BASE = "https://solevia.app"
 SLUG = "mentovia"
 
-# code -> (source file, URL prefix, html lang, hreflang, switch label, home link, title suffix)
+DOC = "privacy"  # "privacy" or "terms"; set by main()
+
+# code -> (source file suffix, URL prefix, html lang, hreflang, switch label, home link)
 LANGS = {
-    "en": ("privacy-en.md", "", "en", "en", "English", "/"),
-    "pt": ("privacy-pt-BR.md", "/pt", "pt-BR", "pt-BR", "Português", "/pt/"),
-    "es": ("privacy-es.md", "/es", "es-419", "es-419", "Español", "/es/"),
-    "fr": ("privacy-fr-CA.md", "/fr", "fr-CA", "fr-CA", "Français", "/"),
+    "en": ("en.md", "", "en", "en", "English", "/"),
+    "pt": ("pt-BR.md", "/pt", "pt-BR", "pt-BR", "Português", "/pt/"),
+    "es": ("es.md", "/es", "es-419", "es-419", "Español", "/es/"),
+    "fr": ("fr-CA.md", "/fr", "fr-CA", "fr-CA", "Français", "/"),
 }
 
 
 def path(code):
-    return f"{LANGS[code][1]}/privacy/{SLUG}/"
+    return f"{LANGS[code][1]}/{DOC}/{SLUG}/"
 
 
 def inline(text):
@@ -65,7 +69,7 @@ def render(md):
         if line.startswith("## "):
             text = line[3:].strip()
             num = re.match(r"(\d+)\.", text)
-            ident = ("delete" if num.group(1) == "8" else f"s{num.group(1)}") if num else ""
+            ident = ("delete" if DOC == "privacy" and num.group(1) == "8" else f"s{num.group(1)}") if num else ""
             out.append(f'<h2 id="{ident}">{inline(text)}</h2>')
             i += 1
             continue
@@ -147,6 +151,7 @@ CSS = """  :root{--bg:#0b0721;--text:#f5f3ff;--muted:#a5a0c9;--accent:#c4b5fd;--
 
 def page(code):
     src, _, lang, _, _, home = LANGS[code]
+    src = f"{DOC}-{src}"
     title, updated, body = render((SRC / src).read_text(encoding="utf-8"))
     alts = "\n".join(
         f'<link rel="alternate" hreflang="{LANGS[c][3]}" href="{BASE}{path(c)}" />' for c in LANGS
@@ -184,11 +189,13 @@ def page(code):
 
 
 def main():
-    for code in LANGS:
-        out = ROOT / path(code).lstrip("/") / "index.html"
-        out.parent.mkdir(parents=True, exist_ok=True)
-        out.write_text(page(code), encoding="utf-8")
-        print("wrote", out.relative_to(ROOT))
+    global DOC
+    for DOC in sys.argv[1:] or ["privacy", "terms"]:
+        for code in LANGS:
+            out = ROOT / path(code).lstrip("/") / "index.html"
+            out.parent.mkdir(parents=True, exist_ok=True)
+            out.write_text(page(code), encoding="utf-8")
+            print("wrote", out.relative_to(ROOT))
 
 
 if __name__ == "__main__":
