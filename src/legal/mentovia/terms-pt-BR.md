@@ -106,7 +106,6 @@ Se você violar estes Termos ou a lei de um jeito que gere uma reclamação cont
 - Nós, e não a Apple, somos responsáveis por tratar as reclamações sobre o Mentovia, incluindo reclamações de responsabilidade pelo produto, reclamações de que o Mentovia não cumpre requisitos legais, reclamações de defesa do consumidor e reclamações de propriedade intelectual.
 - Você confirma que não está em um país sob embargo do governo dos EUA ou apontado como apoiador do terrorismo, e que não está em nenhuma lista do governo dos EUA de partes proibidas ou restritas.
 - A Apple e as suas subsidiárias são terceiras beneficiárias destes Termos e podem exigir o cumprimento deles por você.
-- Compartilhamento Familiar: as assinaturas do Mentovia podem ser compartilhadas pelo Compartilhamento Familiar da Apple.
 
 **Se você baixou o Mentovia do Google Play:** o seu uso também está sujeito aos Termos de Serviço do Google Play. O Google não é responsável pelo Mentovia.
 

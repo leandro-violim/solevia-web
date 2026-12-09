@@ -106,7 +106,6 @@ Si vous enfreignez les présentes Conditions ou la loi d'une manière qui entra�
 - C'est nous, et non Apple, qui sommes responsables du traitement des réclamations relatives à Mentovia, y compris les réclamations en matière de responsabilité du fait des produits, les réclamations selon lesquelles Mentovia ne respecte pas les exigences légales, les réclamations relatives à la protection du consommateur et les réclamations en matière de propriété intellectuelle.
 - Vous confirmez que vous ne vous trouvez pas dans un pays visé par un embargo du gouvernement des États-Unis ou désigné comme soutenant le terrorisme, et que vous ne figurez sur aucune liste de parties interdites ou restreintes du gouvernement des États-Unis.
 - Apple et ses filiales sont des tiers bénéficiaires des présentes Conditions et peuvent les faire valoir contre vous.
-- Partage familial : les abonnements à Mentovia peuvent être partagés au moyen du Partage familial d'Apple.
 
 **Si vous avez téléchargé Mentovia à partir de Google Play :** votre utilisation est également assujettie aux Conditions d'utilisation de Google Play. Google n'est pas responsable de Mentovia.
 

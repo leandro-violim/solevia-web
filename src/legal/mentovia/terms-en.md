@@ -106,7 +106,6 @@ If you break these Terms or the law in a way that causes a claim against us, you
 - We, not Apple, are responsible for handling claims about Mentovia, including product-liability claims, claims that Mentovia does not meet legal requirements, consumer-protection claims, and intellectual-property claims.
 - You confirm you are not in a country under a US government embargo or designated as supporting terrorism, and are not on a US government list of prohibited or restricted parties.
 - Apple and its subsidiaries are third-party beneficiaries of these Terms and may enforce them against you.
-- Family Sharing: Mentovia subscriptions can be shared through Apple Family Sharing.
 
 **If you downloaded Mentovia from Google Play:** your use is also subject to the Google Play Terms of Service. Google is not responsible for Mentovia.
 
