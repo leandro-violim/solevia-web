@@ -130,6 +130,8 @@ Lorsqu'une page contient un exercice que Mentovia ne peut pas encore enseigner, 
 
 **Nous ne recueillons pas :** la localisation précise, les contacts, les identifiants publicitaires, les empreintes faciales ou vocales, ni la navigation dans d'autres applications ou sites. Nous n'utilisons pas de traceurs publicitaires ou de médias sociaux, d'outils d'analyse tiers, de témoins (cookies) publicitaires, ni l'enregistrement de sessions. L'appareil photo, le sélecteur de photos et le sélecteur de fichiers servent uniquement lorsque vous prenez une photo de devoir ou choisissez une photo ou un fichier de devoir.
 
+L'application vérifie auprès du serveur de Sole Via s'il y a des mises à jour de l'application. Cette vérification n'envoie aucun renseignement personnel.
+
 ### Versions d'essai
 
 Les personnes que nous invitons à essayer Mentovia utilisent une clé d'essai. **Pour ces personnes seulement**, nous conservons une copie de chaque numérisation dans un dossier à accès restreint, afin de corriger les erreurs de lecture. La page nettoyée et le rapport technique sont supprimés après **30 jours**. La photo de la page (ligne du nom masquée lorsque l'application la trouve) est conservée jusqu'à **12 mois**, afin de revérifier les mêmes pages imprimées après chaque changement de la lecture. Cela ne s'applique pas à l'application de l'App Store ou de Google Play.

@@ -130,6 +130,8 @@ Cuando una página tiene un ejercicio que Mentovia aún no puede enseñar, la ap
 
 **No recopilamos:** ubicación precisa, contactos, identificadores de publicidad, huellas faciales o de voz, ni la navegación en otras aplicaciones o sitios. No usamos rastreadores publicitarios ni de redes sociales, herramientas de análisis de terceros, cookies publicitarias ni grabación de sesiones. La cámara, el selector de fotos y el selector de archivos se usan solo cuando usted toma una foto de tarea o elige una foto o un archivo de tarea.
 
+La aplicación consulta el servidor de Sole Via para buscar actualizaciones de la aplicación. Esta consulta no envía datos personales.
+
 ### Versiones de prueba
 
 Las personas que invitamos a probar Mentovia usan una clave de prueba. **Solo para quienes prueban**, conservamos una copia de cada escaneo en una carpeta restringida para poder corregir errores de lectura. La página limpia y el informe técnico se eliminan a los **30 días**. La foto de la página (con la línea del nombre cubierta cuando la aplicación la encuentra) se conserva hasta **12 meses**, para volver a comprobar las mismas páginas impresas después de cada cambio en la lectura. Esto no se aplica a la aplicación del App Store ni de Google Play.

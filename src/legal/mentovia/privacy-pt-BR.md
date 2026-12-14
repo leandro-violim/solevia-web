@@ -130,6 +130,8 @@ Quando uma página tem um exercício que o Mentovia ainda não sabe ensinar, o a
 
 **Não coletamos:** localização precisa, contatos, IDs de publicidade, impressões faciais ou de voz, nem a navegação em outros apps ou sites. Não usamos rastreadores de publicidade ou de redes sociais, ferramentas de análise de terceiros, cookies de publicidade nem gravação de sessão. A câmera, o seletor de fotos e o seletor de arquivos são usados só quando você tira uma foto da lição de casa ou escolhe uma foto ou um arquivo da lição de casa.
 
+O app consulta o servidor da Sole Via para buscar atualizações do app. Essa consulta não envia dados pessoais.
+
 ### Versões de teste
 
 As pessoas que convidamos para testar o Mentovia usam uma chave de testador. **Só para testadores**, guardamos uma cópia de cada leitura em uma pasta restrita para podermos corrigir erros de leitura. A página limpa e o relatório técnico são apagados depois de **30 dias**. A foto da página (com a linha do nome coberta quando o app a encontra) é guardada por até **12 meses**, para podermos conferir de novo as mesmas páginas impressas depois de cada mudança na leitura. Isso não se aplica ao app da App Store ou do Google Play.

@@ -130,6 +130,8 @@ When a page has an exercise Mentovia can't teach yet, the app sends us a short *
 
 **We do not collect:** precise location, contacts, advertising IDs, face or voice prints, or browsing on other apps or sites. We don't use advertising or social-media trackers, third-party analytics tools, advertising cookies or session recording. The camera, the photo picker and the file picker are used only when you take a homework photo or choose a homework photo or file.
 
+The app checks Sole Via's server for app updates. This check sends no personal data.
+
 ### Test builds
 
 People we invite to test Mentovia use a tester key. **For testers only**, we keep a copy of each scan in a restricted folder so we can fix reading mistakes. The cleaned page and the technical report are deleted after **30 days**. The page photo (name line covered when the app finds it) is kept up to **12 months**, so we can re-check the same printed pages after each change to the reading. This does not apply to the app from the App Store or Google Play.
