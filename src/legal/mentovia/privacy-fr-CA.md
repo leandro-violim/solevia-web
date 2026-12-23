@@ -1,6 +1,6 @@
 # Politique de confidentialité de Mentovia
 
-**Dernière mise à jour :** 11 décembre 2026 · Version 2026-12-09
+**Dernière mise à jour :** 23 décembre 2026 · Version 2026-12-23
 
 ## 1. En bref
 
@@ -33,7 +33,7 @@ Mentovia est fournie par **Sole Via Entertainment LLC**, Miami, Floride, États-
 - **Il n'y a aucun compte.** Mentovia ne demande ni adresse courriel, ni mot de passe, ni connexion, que ce soit au parent ou à l'élève.
 - **Avis aux parents.** Avant la première numérisation, la configuration montre au parent un court avis en mots simples : la photo des devoirs est envoyée à nos fournisseurs d'IA pour préparer les leçons (Google et Anthropic lisent la page; ElevenLabs ne reçoit que le texte de la leçon, pour créer la voix de Professeure Pluma); nous ne conservons jamais la photo complète, et une copie de chaque exercice enseigné avec les réponses de l'élève, sans nom ni identifiant, est conservée en privé jusqu'à 60 jours pour vérifier l'enseignement; un exercice qu'un adulte choisit de partager est conservé 60 jours; l'identifiant d'installation sert seulement aux limites du forfait, à prévenir les abus et à Tout supprimer; le texte imprimé d'une page peut être réutilisé pour d'autres familles; et comment tout supprimer.
 - Un adulte configure les profils d'élève sur le téléphone. Pendant la configuration initiale, l'écran de l'appareil photo explique que les photos de devoirs sont envoyées à nos fournisseurs d'IA pour préparer les leçons, et toucher **Autoriser l'appareil photo** vaut accord. Le résumé du dimanche reste désactivé tant qu'il n'est pas activé dans les Réglages. L'application ne vérifie pas qui répond, c'est donc à un adulte de faire la configuration. Les deux choix peuvent être modifiés plus tard dans les Réglages, et désactiver un interrupteur met fin à cette utilisation à partir de ce moment (sans les photos de devoirs, Mentovia ne peut pas numériser de pages).
-- Les exercices qui ont posé problème à Mentovia nous sont partagés automatiquement seulement si « Partager les exercices qui ont posé problème à Mentovia » est activé. Un adulte répond à cette question pendant la configuration initiale et peut la changer dans Réglages → Préférences → Confidentialité.
+- Les exercices qui ont posé problème à Mentovia nous sont partagés automatiquement seulement si « Partager les exercices qui ont posé problème à Mentovia » est activé. Un adulte répond à cette question après la première page terminée et peut la changer dans Réglages → Préférences → Confidentialité.
 - Mentovia est destinée aux familles. Les écoles et le personnel enseignant ne doivent pas téléverser les pages des élèves dans Mentovia.
 
 ### Élèves de moins de 13 ans (COPPA)
@@ -65,7 +65,7 @@ Mentovia est conçue pour les parents et les élèves de 13 ans et plus, et les 
 | Renseignement | Pourquoi | Durée de conservation |
 |---|---|---|
 | **Profil de l'élève :** prénom ou surnom, année scolaire (indiquée par la famille ou, à défaut, déduite des pages de devoirs) et les matières pour lesquelles l'élève veut de l'aide. **Conservé sur cet appareil.** | Pour configurer le profil et enseigner au bon niveau | Sur l'appareil, jusqu'au retrait de l'élève, à l'utilisation de **Tout supprimer** ou à la suppression de l'application. Le nom et les matières ne sont jamais envoyés. L'année scolaire peut être envoyée avec une demande de leçon, et une tranche d'années scolaires (par exemple « 3ᵉ à 5ᵉ année ») avec un 👍/👎 sur une leçon |
-| Progrès conservés sur l'appareil : historique des leçons, prix et tenues, la semaine de pratique, les pages propres des 5 dernières leçons et une leçon en cours | Pour que l'élève voie ses prix, reprenne une leçon et revoie ses leçons récentes | Sur l'appareil, comme à la ligne précédente |
+| Progrès conservés sur l'appareil : historique des leçons, prix et tenues, la semaine de pratique, les pages propres des 5 dernières leçons, une leçon en cours et les pages d'un devoir que vous êtes encore en train de numériser, avec les réponses données avant la numérisation de l'histoire, pendant 30 minutes au maximum (si l'application est alors fermée, elles sont supprimées à sa prochaine ouverture) | Pour que l'élève voie ses prix, reprenne une leçon et revoie ses leçons récentes | Sur l'appareil, comme à la ligne précédente |
 | **Photos de devoirs** | Pour lire la page et l'enseigner | **Nous ne conservons jamais la photo complète.** Elle est gardée en mémoire pendant la préparation de la réponse, puis abandonnée. Voir « Pages de manuels partagées » pour les parties imprimées qui peuvent être conservées |
 | Le texte de l'exercice lu à partir de la photo, l'explication et les exercices de pratique | Pour afficher la leçon | Sur l'appareil, comme ci-dessus. Sur notre serveur, seulement comme le décrivent « Pages de manuels partagées » et « Copies de révision » |
 | **Réponses tapées au clavier** (par exemple une phrase ou une histoire que l'élève écrit) | Pour vérifier une réponse que l'application ne peut pas vérifier seule | Envoyées à nos fournisseurs d'IA pour la vérification; nous ne les stockons pas |
@@ -102,7 +102,7 @@ Une copie de révision contient l'exercice tel que l'IA l'a lu, ce que l'élève
 
 Parfois, Mentovia ne peut pas bien lire ou enseigner un exercice : il n'a pas de leçon pour lui, sa lecture est incertaine, l'élève est toujours bloqué après 3 essais, ou quelqu'un touche 👎. Dans ces cas, un adulte peut nous permettre de le corriger en partageant cet exercice. C'est **désactivé** sauf si un adulte l'active :
 
-- **Pendant la configuration initiale**, un écran l'explique et demande **Oui** ou **Non**. Rien n'est choisi d'avance, et Non n'envoie rien. Vous pouvez le changer dans les Réglages.
+- **Après la première page terminée**, une carte dans l'Accueil l'explique et demande **Oui** ou **Non**. Rien n'est choisi d'avance, et Non n'envoie rien. Vous pouvez le changer dans les Réglages.
 - **Plus tard, dans Réglages → Préférences → Confidentialité :** le même choix est l'interrupteur « Partager les exercices qui ont posé problème à Mentovia ». Le désactiver à cet endroit arrête tout envoi.
 
 Une fois activé, l'envoi est automatique : l'exercice n'affiche rien à ce sujet, et il n'y a aucun bouton, fenêtre ou option de menu pour envoyer un exercice. Tant qu'il est désactivé, rien n'est jamais envoyé.

@@ -1,6 +1,6 @@
 # Mentovia Privacy Policy
 
-**Last updated:** December 11, 2026 · Version 2026-12-09
+**Last updated:** December 23, 2026 · Version 2026-12-23
 
 ## 1. The short version
 
@@ -33,7 +33,7 @@ Mentovia is provided by **Sole Via Entertainment LLC**, Miami, Florida, USA ("we
 - **There are no accounts.** Mentovia does not ask for an e-mail address, a password or a sign-in, from a parent or from a student.
 - **Parent notice.** Before the first scan, the setup shows the parent a short notice in plain words: the homework photo goes to our AI providers to build the lessons (Google and Anthropic read the page; ElevenLabs receives only the lesson's text, to make Ms. Pluma's voice); we never keep the full photo, and a copy of each taught exercise with the student's answers, with no name or ID, is kept privately for up to 60 days to check the tutoring; an exercise a grown-up chooses to share is kept 60 days; the install ID is used only for plan limits, to stop abuse and for Delete everything; the printed text of a page can be reused for other families; and how to delete everything.
 - An adult sets up the student profiles on the phone. During setup, the camera screen explains that homework photos are sent to our AI providers to build the lessons, and tapping **Allow camera** is the agreement to that. The Sunday summary is off until it is turned on in Settings. The app doesn't check who answers, so an adult should do the setup. Both can be changed later in Settings, and turning a switch off stops that use from then on (with homework photos off, Mentovia can't scan pages).
-- Exercises Mentovia had trouble with are shared with us automatically only if "Share exercises Mentovia had trouble with" is turned on. An adult answers this during setup and can change it in Settings → Preferences → Privacy.
+- Exercises Mentovia had trouble with are shared with us automatically only if "Share exercises Mentovia had trouble with" is turned on. An adult answers this after the first finished page and can change it in Settings → Preferences → Privacy.
 - Mentovia is for families. Schools and teachers should not upload students' pages in Mentovia.
 
 ### Students under 13 (COPPA)
@@ -65,7 +65,7 @@ Mentovia is made for parents and for students aged 13 and over, and younger stud
 | Information | Why | How long we keep it |
 |---|---|---|
 | **Student profile:** first name or nickname, grade (entered by the family, or worked out from the homework pages when none is set), the subjects the student wants help with. **Kept on this device.** | To set up the profile and teach at the right level | On the device until the student is removed, **Delete everything** is used, or the app is removed. The name and subjects are never sent. The grade may be sent with a lesson request, and a grade band (for example "grades 3–5") with a 👍/👎 on a lesson |
-| Progress kept on the device: lesson history, prizes and outfits, the practice week, the clean pages of the last 5 lessons, a lesson in progress | So the student can see prizes, continue a lesson and review recent lessons | On the device, as above |
+| Progress kept on the device: lesson history, prizes and outfits, the practice week, the clean pages of the last 5 lessons, a lesson in progress, and the pages of a homework you are still scanning, with any answers given before its story is scanned, for up to 30 minutes (if the app is closed then, they are deleted the next time it opens) | So the student can see prizes, continue a lesson and review recent lessons | On the device, as above |
 | **Homework photos** | To read the page and teach it | **The full photo is never kept by us.** It is held in memory while the answer is made, then dropped. See "Shared textbook pages" for the printed parts that may be kept |
 | The exercise text read from the photo, the explanation and the practice exercises | To show the lesson | On the device, as above. On our server only as described under "Shared textbook pages" and "Review copies" |
 | **Typed answers** (for example a sentence or a story the student types) | To check an answer the app cannot check by itself | Sent to our AI providers for the check; not stored by us |
@@ -102,7 +102,7 @@ A review copy holds the exercise as the AI read it, what the student wrote on it
 
 Sometimes Mentovia can't read or teach an exercise well: it has no lesson for it, its read is unsure, the student is still stuck after 3 tries, or someone taps 👎. In those cases a grown-up can let us fix it by sharing that exercise. It is **off** unless a grown-up turns it on:
 
-- **During setup**, a screen explains it and asks **Yes** or **No**. Nothing is chosen in advance, and No sends nothing. You can change it in Settings.
+- **After the first finished page**, a card on Home explains it and asks **Yes** or **No**. Nothing is chosen in advance, and No sends nothing. You can change it in Settings.
 - **Later, in Settings → Preferences → Privacy:** the same choice is the switch "Share exercises Mentovia had trouble with". Turning it off there stops all sending.
 
 Once it is on, sending is automatic: the exercise shows nothing about it, and there is no button, pop-up or menu entry to send one exercise. While it is off, nothing is ever sent.

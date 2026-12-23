@@ -1,6 +1,6 @@
 # Política de Privacidade do Mentovia
 
-**Última atualização:** 11 de dezembro de 2026 · Versão 2026-12-09
+**Última atualização:** 23 de dezembro de 2026 · Versão 2026-12-23
 
 ## 1. Em resumo
 
@@ -33,7 +33,7 @@ O Mentovia é oferecido pela **Sole Via Entertainment LLC**, Miami, Flórida, EU
 - **Não há contas.** O Mentovia não pede endereço de e-mail, senha nem login, nem do pai ou da mãe, nem do aluno.
 - **Aviso aos pais.** Antes da primeira foto, a configuração mostra ao pai ou à mãe um aviso curto, em palavras simples: a foto da lição de casa vai para os nossos provedores de IA para criar as aulas (o Google e a Anthropic leem a página; a ElevenLabs recebe só o texto da aula, para criar a voz da Professora Pluma); nunca guardamos a foto inteira, e uma cópia de cada exercício ensinado com as respostas do aluno, sem nome nem ID, fica guardada em particular por até 60 dias para conferir o ensino; um exercício que um adulto escolhe compartilhar fica guardado por 60 dias; o ID de instalação é usado só para os limites do plano, para evitar abusos e para o Apagar tudo; o texto impresso de uma página pode ser reutilizado para outras famílias; e como apagar tudo.
 - Um adulto configura os perfis dos alunos no celular. Durante a configuração, a tela da câmera explica que as fotos da lição de casa são enviadas aos nossos provedores de IA para criar as aulas, e tocar em **Permitir câmera** é a concordância com isso. O resumo de domingo fica desligado até ser ativado em Configurações. O app não verifica quem responde, então um adulto deve fazer a configuração. As duas coisas podem ser mudadas depois em Configurações, e desligar uma opção interrompe esse uso a partir daquele momento (com as fotos da lição de casa desligadas, o Mentovia não consegue ler páginas).
-- Exercícios em que o Mentovia teve dificuldade só são compartilhados conosco automaticamente se "Compartilhar exercícios em que o Mentovia teve dificuldade" estiver ativado. Um adulto responde isso durante a configuração inicial e pode mudar em Configurações → Preferências → Privacidade.
+- Exercícios em que o Mentovia teve dificuldade só são compartilhados conosco automaticamente se "Compartilhar exercícios em que o Mentovia teve dificuldade" estiver ativado. Um adulto responde isso depois da primeira página concluída e pode mudar em Configurações → Preferências → Privacidade.
 - O Mentovia é para famílias. Escolas e professores não devem enviar páginas de alunos pelo Mentovia.
 
 ### Alunos com menos de 13 anos (COPPA)
@@ -65,7 +65,7 @@ O Mentovia foi feito para pais e para alunos a partir de 13 anos, e alunos mais 
 | Informação | Por quê | Por quanto tempo guardamos |
 |---|---|---|
 | **Perfil do aluno:** primeiro nome ou apelido, ano escolar (informado pela família, ou deduzido das páginas da lição quando nenhum está definido), as matérias em que o aluno quer ajuda. **Fica guardado neste aparelho.** | Para configurar o perfil e ensinar no nível certo | No aparelho até o aluno ser removido, **Apagar tudo** ser usado ou o app ser removido. O nome e as matérias nunca são enviados. O ano escolar pode ser enviado com um pedido de aula, e uma faixa de anos escolares (por exemplo "3º ao 5º ano") com um 👍/👎 em uma aula |
-| Progresso guardado no aparelho: histórico de aulas, prêmios e roupas, a semana de prática, as páginas limpas das últimas 5 aulas, uma aula em andamento | Para que o aluno veja os prêmios, continue uma aula e revise aulas recentes | No aparelho, como acima |
+| Progresso guardado no aparelho: histórico de aulas, prêmios e roupas, a semana de prática, as páginas limpas das últimas 5 aulas, uma aula em andamento e as páginas de uma lição de casa que você ainda está escaneando, com as respostas dadas antes de escanear a história, por até 30 minutos (se o app estiver fechado nesse momento, elas são apagadas na próxima vez que ele for aberto) | Para que o aluno veja os prêmios, continue uma aula e revise aulas recentes | No aparelho, como acima |
 | **Fotos da lição de casa** | Para ler a página e ensiná-la | **Nunca guardamos a foto inteira.** Ela fica na memória enquanto a resposta é preparada e depois é descartada. Veja em "Páginas de livros didáticos compartilhadas" as partes impressas que podem ser guardadas |
 | O texto do exercício lido da foto, a explicação e os exercícios de prática | Para mostrar a aula | No aparelho, como acima. No nosso servidor, só como descrito em "Páginas de livros didáticos compartilhadas" e "Cópias de revisão" |
 | **Respostas digitadas** (por exemplo, uma frase ou uma história que o aluno digita) | Para verificar uma resposta que o app não consegue verificar sozinho | Enviadas aos nossos provedores de IA para a verificação; não são guardadas por nós |
@@ -102,7 +102,7 @@ Uma cópia de revisão contém o exercício como a IA o leu, o que o aluno escre
 
 Às vezes o Mentovia não consegue ler ou ensinar bem um exercício: não tem aula para ele, a leitura não é segura, o aluno continua travado depois de 3 tentativas, ou alguém toca em 👎. Nesses casos, um adulto pode nos deixar corrigi-lo compartilhando esse exercício. Isso fica **desativado**, a menos que um adulto o ative:
 
-- **Durante a configuração inicial**, uma tela explica isso e pergunta **Sim** ou **Não**. Nada vem escolhido de antemão, e Não não envia nada. Você pode mudar isso em Configurações.
+- **Depois da primeira página concluída**, um cartão no Início explica isso e pergunta **Sim** ou **Não**. Nada vem escolhido de antemão, e Não não envia nada. Você pode mudar isso em Configurações.
 - **Depois, em Configurações → Preferências → Privacidade:** a mesma escolha é a opção "Compartilhar exercícios em que o Mentovia teve dificuldade". Desativá-la ali interrompe todo o envio.
 
 Depois de ativado, o envio é automático: o exercício não mostra nada sobre isso, e não há botão, janela ou item de menu para enviar um exercício. Enquanto estiver desativado, nada é enviado.
