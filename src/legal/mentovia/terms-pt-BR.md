@@ -33,8 +33,8 @@ Estes Termos são um acordo entre nós e o pai, a mãe ou o responsável legal q
 
 - **Você continua sendo dono** de tudo o que você ou o seu aluno enviam: fotos, textos e respostas ("Seu Conteúdo").
 - Você nos dá uma **permissão limitada** para usar o Seu Conteúdo **só para oferecer o Mentovia a você** (por exemplo, para ler o exercício e criar a explicação e os exercícios de prática). Essa permissão termina quando o conteúdo é apagado.
-- **Não publicamos** o Seu Conteúdo, não o compartilhamos com outros usuários, não o vendemos e não o usamos para treinar modelos de IA. Nunca guardamos a foto inteira em nossos servidores; as partes que são guardadas, e por quanto tempo, estão descritas na Política de Privacidade.
-- Envie só lição de casa. Antes de tirar uma foto, evite incluir rostos, nomes completos, endereços ou outros dados pessoais. **O Mentovia cobre só a linha onde o aluno escreve o nome**; a foto é usada só para ler e ensinar a página, e nunca guardamos a foto inteira em nossos servidores. A foto de uma aula não terminada fica só no seu aparelho, até a aula ser terminada ou por 7 dias (veja a Política de Privacidade).
+- **Não publicamos** o Seu Conteúdo, não o compartilhamos com outros usuários, não o vendemos e não o usamos para treinar modelos de IA. Nunca guardamos a foto inteira em nossos servidores, a menos que um adulto tenha escolhido compartilhá-la; as partes que são guardadas, e por quanto tempo, estão descritas na Política de Privacidade.
+- Envie só lição de casa. Antes de tirar uma foto, evite incluir rostos, nomes completos, endereços ou outros dados pessoais. **O Mentovia cobre só a linha onde o aluno escreve o nome**; a foto é usada só para ler e ensinar a página ou, se um adulto escolheu compartilhá-la, para corrigir o que deu errado, e nos outros casos nunca guardamos a foto inteira em nossos servidores. A foto de uma aula não terminada fica só no seu aparelho, até a aula ser terminada ou por 7 dias; com mais prática no fim, até ela ser terminada (veja a Política de Privacidade).
 - Fora as cópias de revisão privadas e as páginas de livros didáticos compartilhadas descritas na Política de Privacidade, pediremos permissão aos pais antes de usar o Seu Conteúdo para melhorar o Mentovia.
 
 ## 6. Uso adequado
@@ -60,7 +60,7 @@ Você concorda em não:
 
 ## 8. Privacidade
 
-Como tratamos as informações pessoais, incluindo as informações dos alunos, está explicado na nossa Política de Privacidade. Em resumo: sem anúncios, sem venda de dados, sem rastreamento entre apps, a foto inteira nunca é guardada em nossos servidores, e os pais podem ver e apagar os dados da família a qualquer momento.
+Como tratamos as informações pessoais, incluindo as informações dos alunos, está explicado na nossa Política de Privacidade. Em resumo: sem anúncios, sem venda de dados, sem rastreamento entre apps, a foto inteira nunca é guardada em nossos servidores, a menos que um adulto tenha escolhido compartilhá-la, e os pais podem ver e apagar os dados da família a qualquer momento.
 
 ## 9. Nosso app e nosso conteúdo
 

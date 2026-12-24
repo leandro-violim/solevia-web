@@ -33,8 +33,8 @@ These Terms are an agreement between us and the parent or legal guardian who ins
 
 - **You keep ownership** of everything you or your student upload: photos, text and answers ("Your Content").
 - You give us a **limited permission** to use Your Content **only to provide Mentovia to you** (for example, to read the exercise, build the explanation and practice exercises). This permission ends when the content is deleted.
-- We **do not publish** Your Content, share it with other users, sell it, or use it to train AI models. We never keep the full photo on our servers; the parts that are kept, and for how long, are described in the Privacy Policy.
-- Please only upload homework. Before taking a photo, avoid including faces, full names, addresses or other personal details. **Mentovia covers only the line where the student writes a name**; the photo is used only to read and teach the page, and we never keep the full photo on our servers. The photo of an unfinished lesson stays on your device only, until the lesson is finished or for 7 days (see the Privacy Policy).
+- We **do not publish** Your Content, share it with other users, sell it, or use it to train AI models. We never keep the full photo on our servers, unless a grown-up chose to share it; the parts that are kept, and for how long, are described in the Privacy Policy.
+- Please only upload homework. Before taking a photo, avoid including faces, full names, addresses or other personal details. **Mentovia covers only the line where the student writes a name**; the photo is used only to read and teach the page or, if a grown-up chose to share it, to fix what went wrong, and otherwise we never keep the full photo on our servers. The photo of an unfinished lesson stays on your device only, until the lesson is finished or for 7 days; with extra practice at the end, until that is done (see the Privacy Policy).
 - Apart from the private review copies and the shared textbook pages described in the Privacy Policy, we will ask parents first before we use Your Content to improve Mentovia.
 
 ## 6. Fair use
@@ -60,7 +60,7 @@ You agree not to:
 
 ## 8. Privacy
 
-How we handle personal information, including students' information, is explained in our Privacy Policy. In short: no ads, no selling of data, no tracking across apps, the full photo is never kept on our servers, and parents can see and delete their family's data at any time.
+How we handle personal information, including students' information, is explained in our Privacy Policy. In short: no ads, no selling of data, no tracking across apps, the full photo is never kept on our servers unless a grown-up chose to share it, and parents can see and delete their family's data at any time.
 
 ## 9. Our app and content
 
