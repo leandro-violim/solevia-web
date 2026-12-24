@@ -18,7 +18,7 @@ Estos Términos son un acuerdo entre nosotros y el padre, la madre o el tutor le
 ## 3. Qué es Mentovia y qué no es
 
 - Mentovia es una **herramienta de apoyo para practicar las tareas en casa**. Explica los ejercicios paso a paso a partir de una foto de la tarea y crea ejercicios de práctica similares.
-- **Profe Pluma es una asistente de inteligencia artificial, no una persona.** Las explicaciones, las voces y los ejercicios de práctica son generados por inteligencia artificial.
+- **Profe Pluma es una asistente de inteligencia artificial, no una persona.** Las tarjetas de ejercicio, sus dibujos, las respuestas con las que se revisan, las explicaciones, las voces y los ejercicios de práctica son generados por inteligencia artificial.
 - **La inteligencia artificial puede cometer errores.** Puede leer mal la letra o una foto, o explicar algo de una manera distinta a como lo enseña la escuela del estudiante. Le pedimos revisar las respuestas importantes y tomar al maestro y los materiales de la escuela como la referencia principal.
 - Mentovia está diseñada para **enseñar, no para entregar respuestas**: le pide al estudiante que lo intente primero y le da pistas antes de mostrar una solución. Mentovia no debe usarse para hacer trampa en exámenes, pruebas o trabajos que la escuela indique que deben hacerse sin ayuda.
 - Mentovia no pone calificaciones ni hace evaluaciones oficiales de un estudiante, y no constituye asesoría profesional, médica, psicológica ni legal.

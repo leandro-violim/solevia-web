@@ -18,7 +18,7 @@ Les présentes Conditions constituent une entente entre nous et le parent ou le 
 ## 3. Ce qu'est Mentovia, et ce qu'elle n'est pas
 
 - Mentovia est un **outil d'aide à l'étude pour pratiquer les devoirs à la maison**. Elle explique les exercices étape par étape à partir d'une photo du devoir et crée des exercices de pratique semblables.
-- **Professeure Pluma est une assistante d'IA, et non une personne.** Les explications, les voix et les exercices de pratique sont générés par intelligence artificielle.
+- **Professeure Pluma est une assistante d'IA, et non une personne.** Les cartes d'exercice, leurs dessins, les réponses qui servent à les vérifier, les explications, les voix et les exercices de pratique sont générés par intelligence artificielle.
 - **L'IA peut faire des erreurs.** Elle peut mal lire une écriture manuscrite ou une photo, ou expliquer une notion d'une façon différente de celle enseignée à l'école de l'élève. Veuillez vérifier les réponses importantes et considérer l'enseignant et le matériel scolaire comme la référence principale.
 - Mentovia est conçue pour **enseigner, et non pour donner les réponses** : elle demande à l'élève d'essayer d'abord et donne des indices avant de montrer une solution. Mentovia ne doit pas être utilisée pour tricher lors d'examens, de jeux-questionnaires ou de travaux que l'école exige de faire sans aide.
 - Mentovia ne donne pas de notes ni d'évaluations officielles d'un élève, et ne constitue pas un avis professionnel, médical, psychologique ou juridique.

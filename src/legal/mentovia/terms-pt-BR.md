@@ -18,7 +18,7 @@ Estes Termos são um acordo entre nós e o pai, a mãe ou o responsável legal q
 ## 3. O que o Mentovia é, e o que não é
 
 - O Mentovia é um **apoio aos estudos para praticar a lição de casa em casa**. Ele explica os exercícios passo a passo a partir de uma foto da lição de casa e cria exercícios de prática parecidos.
-- **A Professora Pluma é uma assistente de IA, não uma pessoa.** As explicações, as vozes e os exercícios de prática são gerados por inteligência artificial.
+- **A Professora Pluma é uma assistente de IA, não uma pessoa.** Os cartões de exercício, os desenhos, as respostas usadas para conferi-los, as explicações, as vozes e os exercícios de prática são gerados por inteligência artificial.
 - **A IA pode errar.** Ela pode ler mal a letra ou uma foto, ou explicar algo de um jeito diferente de como a escola do seu aluno ensina. Confira as respostas importantes e tenha o professor e o material da escola como a referência principal.
 - O Mentovia foi feito para **ensinar, não para entregar respostas**: ele pede que o aluno tente primeiro e dá dicas antes de mostrar uma solução. O Mentovia não deve ser usado para colar em provas, testes ou trabalhos que a escola diz que devem ser feitos sem ajuda.
 - O Mentovia não dá notas nem faz avaliações oficiais de um aluno, e não é orientação profissional, médica, psicológica ou jurídica.
