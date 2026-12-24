@@ -1,6 +1,6 @@
 # Conditions d'utilisation de Mentovia
 
-**Dernière mise à jour :** 11 décembre 2026 · Version 2026-12-09
+**Dernière mise à jour :** [RELEASE-DATE] · Version [RELEASE-DATE]
 
 ## 1. Qui nous sommes
 
@@ -33,8 +33,8 @@ Les présentes Conditions constituent une entente entre nous et le parent ou le 
 
 - **Vous demeurez propriétaire** de tout ce que vous ou l'élève téléversez : photos, textes et réponses (« Votre contenu »).
 - Vous nous accordez une **permission limitée** d'utiliser Votre contenu **uniquement pour vous fournir Mentovia** (par exemple, pour lire l'exercice, préparer l'explication et les exercices de pratique). Cette permission prend fin lorsque le contenu est supprimé.
-- Nous **ne publions pas** Votre contenu, ne le partageons pas avec d'autres utilisateurs, ne le vendons pas et ne l'utilisons pas pour entraîner des modèles d'IA. Nous ne conservons jamais la photo complète; les parties conservées, et pour combien de temps, sont décrites dans la Politique de confidentialité.
-- Veuillez téléverser uniquement des devoirs. Avant de prendre une photo, évitez d'y inclure des visages, des noms complets, des adresses ou d'autres renseignements personnels. **Mentovia masque seulement la ligne où l'élève écrit son nom**; la photo sert uniquement à lire et à enseigner la page, et la photo complète n'est pas conservée (voir la Politique de confidentialité).
+- Nous **ne publions pas** Votre contenu, ne le partageons pas avec d'autres utilisateurs, ne le vendons pas et ne l'utilisons pas pour entraîner des modèles d'IA. Nous ne conservons jamais la photo complète sur nos serveurs; les parties conservées, et pour combien de temps, sont décrites dans la Politique de confidentialité.
+- Veuillez téléverser uniquement des devoirs. Avant de prendre une photo, évitez d'y inclure des visages, des noms complets, des adresses ou d'autres renseignements personnels. **Mentovia masque seulement la ligne où l'élève écrit son nom**; la photo sert uniquement à lire et à enseigner la page, et nous ne conservons jamais la photo complète sur nos serveurs. La photo d'une leçon non terminée reste uniquement sur votre appareil, jusqu'à la fin de la leçon ou pendant 7 jours (voir la Politique de confidentialité).
 - En dehors des copies de révision privées et des pages de manuels partagées décrites dans la Politique de confidentialité, nous demanderons d'abord la permission des parents avant d'utiliser Votre contenu pour améliorer Mentovia.
 
 ## 6. Utilisation équitable
@@ -60,7 +60,7 @@ Vous acceptez de ne pas :
 
 ## 8. Confidentialité
 
-La façon dont nous traitons les renseignements personnels, y compris ceux des élèves, est expliquée dans notre Politique de confidentialité. En bref : aucune publicité, aucune vente de données, aucun suivi entre applications, la photo complète n'est jamais conservée, et les parents peuvent consulter et supprimer les données de leur famille en tout temps.
+La façon dont nous traitons les renseignements personnels, y compris ceux des élèves, est expliquée dans notre Politique de confidentialité. En bref : aucune publicité, aucune vente de données, aucun suivi entre applications, la photo complète n'est jamais conservée sur nos serveurs, et les parents peuvent consulter et supprimer les données de leur famille en tout temps.
 
 ## 9. Notre application et notre contenu
 
