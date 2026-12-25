@@ -55,7 +55,7 @@ You agree not to:
 - **Auto-renewal:** subscriptions renew automatically at the end of each period at the then-current price, unless you cancel at least 24 hours before the period ends. Manage or cancel in your App Store or Google Play subscription settings. After you cancel, you keep access until the end of the paid period.
 - **Payments and refunds** are handled by Apple or Google under their rules. Refund requests go to the store. Where the law of your country gives you extra rights, those rights apply.
 - **Price changes:** if we change the price of your plan, the store will notify you in advance as its rules require, and you can cancel before the new price applies.
-- **Pages each month:** Basic includes 30 homework pages a month and Plus 60, shared by the whole family. After that, new pages can be scanned again from the next monthly reset; the app shows the date. A photo we can't read doesn't count, and neither does the very same photo sent again within an hour.
+- **Pages each month:** Basic includes 30 homework pages a month and Plus 60, shared by the whole family. The free trial includes 15 homework pages in all, on either plan; the monthly pages start on the first paid day. After that, new pages can be scanned again from the next monthly reset; the app shows the date. A photo we can't read doesn't count, and neither does the very same photo sent again within an hour.
 - Only adults can buy subscriptions, and only from the parent area of the app.
 
 ## 8. Privacy
