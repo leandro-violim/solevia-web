@@ -33,7 +33,7 @@ Mentovia is provided by **Sole Via Entertainment LLC**, Miami, Florida, USA ("we
 - **There are no accounts.** Mentovia does not ask for an e-mail address, a password or a sign-in, from a parent or from a student.
 - **Parent notice.** Before the first scan, the setup shows the parent a short notice in plain words: the homework photo goes to our AI providers to build the lessons (Google and Anthropic read the page, and the student's answers may go to them too, to check them, explain a mistake or make practice; ElevenLabs receives only the words Ms. Pluma says, which can repeat an answer the student gave, to make her voice); we never keep the full photo on our servers, unless a grown-up chose to share it, and we may keep a private copy of a taught exercise with the student's answers, with no name or ID, for up to 60 days to check the tutoring; an exercise a grown-up chooses to share, or the photo of its whole page, is kept 60 days; the install ID is used only for plan limits, to stop abuse, to turn new features on step by step and for Delete everything; the printed text of a page can be reused for other families; and how to delete everything.
 - An adult sets up the student profiles on the phone. During setup, the camera screen explains that homework photos are sent to our AI providers to build the lessons, and tapping **Allow camera** is the agreement to that. The Sunday summary is off until it is turned on in Settings. The app doesn't check who answers, so an adult should do the setup. Both can be changed later in Settings, and turning a switch off stops that use from then on (with homework photos off, Mentovia can't scan pages).
-- Exercises Mentovia had trouble with are shared with us automatically only if "Share exercises Mentovia had trouble with" is turned on. An adult answers this after the first finished page and can change it in Settings → Preferences → Privacy. An adult who said yes when only the picture of one exercise was shared is asked again, once, before the photo of a whole page is ever sent.
+- Exercises Mentovia had trouble with are shared with us automatically only if "Share exercises Mentovia had trouble with" is turned on. It is off until an adult turns it on in Settings → Preferences → Privacy.
 - Mentovia is for families. Schools and teachers should not upload students' pages in Mentovia.
 
 ### Students under 13 (COPPA)
@@ -102,9 +102,8 @@ A review copy holds the exercise as the AI read it, what the student wrote on it
 
 Sometimes Mentovia can't read or teach an exercise well: it has no lesson for it, its read is unsure, the student is still stuck after 3 tries, or someone taps 👎 or reports a problem. In those cases a grown-up can let us fix it by sharing that exercise. It is **off** unless a grown-up turns it on:
 
-- **After the first finished page**, a card on Home explains it and asks **Yes** or **No**. Nothing is chosen in advance, and No sends nothing. You can change it in Settings.
-- **Later, in Settings → Preferences → Privacy:** the same choice is the switch "Share exercises Mentovia had trouble with". Turning it off there stops all sending.
-- **If you said yes when only the picture of one exercise was shared**, a card on Home asks you again, once. Until you say Yes there, or turn the switch off and on again, the photo of a whole page is never sent. Answering No turns sharing off.
+- **In Settings → Preferences → Privacy,** the switch "Share exercises Mentovia had trouble with" is off until a grown-up turns it on. Turning it off stops all sending.
+- **If it was turned on when only the picture of one exercise was shared,** the photo of a whole page is never sent until a grown-up turns the switch off and on again.
 
 Once it is on, sending is automatic: the exercise shows nothing about it, and there is no button, pop-up or menu entry to send one exercise. While it is off, nothing is ever sent.
 
