@@ -102,7 +102,7 @@ Une copie de révision contient l'exercice tel que l'IA l'a lu, ce que l'élève
 
 Parfois, Mentovia ne peut pas bien lire ou enseigner un exercice : il n'a pas de leçon pour lui, sa lecture est incertaine, l'élève est toujours bloqué après 3 essais, ou quelqu'un touche 👎 ou signale un problème. Dans ces cas, un adulte peut nous permettre de le corriger en partageant cet exercice. C'est **désactivé** sauf si un adulte l'active :
 
-- **Dans Réglages → Préférences → Confidentialité,** l'interrupteur « Partager les exercices qui ont posé problème à Mentovia » reste désactivé tant qu'un adulte ne l'active pas. Le désactiver arrête tout envoi.
+- **Dans Réglages → Préférences → Confidentialité,** l'interrupteur « Partager les exercices qui ont posé problème à Mentovia » reste désactivé tant qu'un adulte ne l'active pas. Le désactiver arrête tout envoi. Dans les versions de l'application antérieures à la présente politique, l'application pose aussi la question une fois à un adulte, et un oui à cet endroit l'active.
 - **S'il a été activé quand seule l'image d'un exercice était partagée,** la photo d'une page entière n'est jamais envoyée tant qu'un adulte n'a pas désactivé puis réactivé l'interrupteur.
 
 Une fois activé, l'envoi est automatique : l'exercice n'affiche rien à ce sujet, et il n'y a aucun bouton, fenêtre ou option de menu pour envoyer un exercice. Tant qu'il est désactivé, rien n'est jamais envoyé.

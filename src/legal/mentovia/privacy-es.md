@@ -102,7 +102,7 @@ Una copia de revisión contiene el ejercicio tal como lo leyó la inteligencia a
 
 A veces Mentovia no puede leer o enseñar bien un ejercicio: no tiene una lección para él, su lectura es dudosa, el estudiante sigue atascado después de 3 intentos o alguien toca 👎 o informa de un problema. En esos casos, una persona adulta puede dejarnos arreglarlo compartiendo ese ejercicio. Está **desactivado** salvo que una persona adulta lo active:
 
-- **En Ajustes → Preferencias → Privacidad,** el interruptor "Compartir ejercicios con los que Mentovia tuvo problemas" está desactivado hasta que una persona adulta lo active. Desactivarlo detiene todos los envíos.
+- **En Ajustes → Preferencias → Privacidad,** el interruptor "Compartir ejercicios con los que Mentovia tuvo problemas" está desactivado hasta que una persona adulta lo active. Desactivarlo detiene todos los envíos. En las versiones de la aplicación anteriores a esta política, la aplicación también se lo pregunta una vez a una persona adulta, y un sí ahí lo activa.
 - **Si se activó cuando solo se compartía la imagen de un ejercicio,** la foto de una página completa nunca se envía hasta que una persona adulta desactive el interruptor y lo vuelva a activar.
 
 Una vez activado, el envío es automático: el ejercicio no muestra nada al respecto, y no hay ningún botón, ventana ni opción de menú para enviar un ejercicio. Mientras está desactivado, nunca se envía nada.

@@ -102,7 +102,7 @@ A review copy holds the exercise as the AI read it, what the student wrote on it
 
 Sometimes Mentovia can't read or teach an exercise well: it has no lesson for it, its read is unsure, the student is still stuck after 3 tries, or someone taps 👎 or reports a problem. In those cases a grown-up can let us fix it by sharing that exercise. It is **off** unless a grown-up turns it on:
 
-- **In Settings → Preferences → Privacy,** the switch "Share exercises Mentovia had trouble with" is off until a grown-up turns it on. Turning it off stops all sending.
+- **In Settings → Preferences → Privacy,** the switch "Share exercises Mentovia had trouble with" is off until a grown-up turns it on. Turning it off stops all sending. In versions of the app from before this policy, the app also asks an adult once, and a yes there turns it on.
 - **If it was turned on when only the picture of one exercise was shared,** the photo of a whole page is never sent until a grown-up turns the switch off and on again.
 
 Once it is on, sending is automatic: the exercise shows nothing about it, and there is no button, pop-up or menu entry to send one exercise. While it is off, nothing is ever sent.

@@ -102,7 +102,7 @@ Uma cópia de revisão contém o exercício como a IA o leu, o que o aluno escre
 
 Às vezes o Mentovia não consegue ler ou ensinar bem um exercício: não tem aula para ele, a leitura não é segura, o aluno continua travado depois de 3 tentativas, ou alguém toca em 👎 ou relata um problema. Nesses casos, um adulto pode nos deixar corrigi-lo compartilhando esse exercício. Isso fica **desativado**, a menos que um adulto o ative:
 
-- **Em Configurações → Preferências → Privacidade,** a opção "Compartilhar exercícios em que o Mentovia teve dificuldade" fica desativada até que um adulto a ative. Desativá-la interrompe todo o envio.
+- **Em Configurações → Preferências → Privacidade,** a opção "Compartilhar exercícios em que o Mentovia teve dificuldade" fica desativada até que um adulto a ative. Desativá-la interrompe todo o envio. Nas versões do app anteriores a esta política, o app também pergunta uma vez a um adulto, e um sim ali ativa a opção.
 - **Se ela foi ativada quando só a imagem de um exercício era compartilhada,** a foto de uma página inteira nunca é enviada até que um adulto desative a opção e a ative de novo.
 
 Depois de ativado, o envio é automático: o exercício não mostra nada sobre isso, e não há botão, janela ou item de menu para enviar um exercício. Enquanto estiver desativado, nada é enviado.
