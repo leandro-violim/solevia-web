@@ -55,7 +55,7 @@ Você concorda em não:
 - **Renovação automática:** as assinaturas são renovadas automaticamente no fim de cada período, pelo preço em vigor na época, a menos que você cancele pelo menos 24 horas antes do fim do período. Gerencie ou cancele nas configurações de assinatura da App Store ou do Google Play. Depois de cancelar, você mantém o acesso até o fim do período pago.
 - **Os pagamentos e os reembolsos** são feitos pela Apple ou pelo Google, conforme as regras deles. Os pedidos de reembolso são feitos à loja. Quando a lei do seu país der a você direitos adicionais, esses direitos valem.
 - **Mudanças de preço:** se mudarmos o preço do seu plano, a loja avisará você com antecedência, como as regras dela exigem, e você poderá cancelar antes que o novo preço passe a valer.
-- **Páginas por mês:** o Basic inclui 30 páginas de lição de casa por mês e o Plus 60, compartilhadas por toda a família. Depois disso, novas páginas podem ser fotografadas de novo a partir da próxima renovação mensal do limite; o app mostra a data. Fotografar de novo a mesma página não gasta outra página.
+- **Páginas por mês:** o Basic inclui 30 páginas de lição de casa por mês e o Plus 60, compartilhadas por toda a família. Depois disso, novas páginas podem ser fotografadas de novo a partir da próxima renovação mensal do limite; o app mostra a data. Uma foto que não conseguimos ler não gasta uma página, e exatamente a mesma foto enviada de novo dentro de uma hora também não.
 - Só adultos podem comprar assinaturas, e só pela área dos pais no app.
 
 ## 8. Privacidade

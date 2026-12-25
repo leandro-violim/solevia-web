@@ -55,7 +55,7 @@ Usted se compromete a no:
 - **Renovación automática:** las suscripciones se renuevan automáticamente al final de cada periodo al precio vigente en ese momento, a menos que usted cancele al menos 24 horas antes de que termine el periodo. Administre o cancele su suscripción en la configuración de suscripciones del App Store o de Google Play. Después de cancelar, usted conserva el acceso hasta el final del periodo pagado.
 - **Los pagos y los reembolsos** los gestionan Apple o Google conforme a sus propias reglas. Las solicitudes de reembolso se hacen a la tienda. Cuando la ley de su país le otorgue derechos adicionales, esos derechos se aplican.
 - **Cambios de precio:** si cambiamos el precio de su plan, la tienda le avisará con anticipación según lo exijan sus reglas, y usted podrá cancelar antes de que se aplique el nuevo precio.
-- **Páginas cada mes:** Básico incluye 30 páginas de tarea al mes y Plus 60, compartidas por toda la familia. Después, se pueden escanear páginas nuevas otra vez a partir del siguiente reinicio mensual; la aplicación muestra la fecha. Una página que se vuelve a tomar no se suma al total.
+- **Páginas cada mes:** Básico incluye 30 páginas de tarea al mes y Plus 60, compartidas por toda la familia. Después, se pueden escanear páginas nuevas otra vez a partir del siguiente reinicio mensual; la aplicación muestra la fecha. Una foto que no podemos leer no se suma al total, y tampoco exactamente la misma foto enviada otra vez dentro de una hora.
 - Solo las personas adultas pueden comprar suscripciones, y solo desde el área de padres de la aplicación.
 
 ## 8. Privacidad
