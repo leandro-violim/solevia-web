@@ -1,6 +1,6 @@
 # Conditions d'utilisation de Mentovia
 
-**Dernière mise à jour :** 11 décembre 2026 · Version 2026-12-09
+**Dernière mise à jour :** 26 décembre 2026 · Version 2026-12-26
 
 ## 1. Qui nous sommes
 
@@ -18,7 +18,7 @@ Les présentes Conditions constituent une entente entre nous et le parent ou le 
 ## 3. Ce qu'est Mentovia, et ce qu'elle n'est pas
 
 - Mentovia est un **outil d'aide à l'étude pour pratiquer les devoirs à la maison**. Elle explique les exercices étape par étape à partir d'une photo du devoir et crée des exercices de pratique semblables.
-- **Professeure Pluma est une assistante d'IA, et non une personne.** Les explications, les voix et les exercices de pratique sont générés par intelligence artificielle.
+- **Professeure Pluma est une assistante d'IA, et non une personne.** Les cartes d'exercice, leurs dessins, les réponses qui servent à les vérifier, les explications, les voix et les exercices de pratique sont générés par intelligence artificielle.
 - **L'IA peut faire des erreurs.** Elle peut mal lire une écriture manuscrite ou une photo, ou expliquer une notion d'une façon différente de celle enseignée à l'école de l'élève. Veuillez vérifier les réponses importantes et considérer l'enseignant et le matériel scolaire comme la référence principale.
 - Mentovia est conçue pour **enseigner, et non pour donner les réponses** : elle demande à l'élève d'essayer d'abord et donne des indices avant de montrer une solution. Mentovia ne doit pas être utilisée pour tricher lors d'examens, de jeux-questionnaires ou de travaux que l'école exige de faire sans aide.
 - Mentovia ne donne pas de notes ni d'évaluations officielles d'un élève, et ne constitue pas un avis professionnel, médical, psychologique ou juridique.
@@ -33,8 +33,8 @@ Les présentes Conditions constituent une entente entre nous et le parent ou le 
 
 - **Vous demeurez propriétaire** de tout ce que vous ou l'élève téléversez : photos, textes et réponses (« Votre contenu »).
 - Vous nous accordez une **permission limitée** d'utiliser Votre contenu **uniquement pour vous fournir Mentovia** (par exemple, pour lire l'exercice, préparer l'explication et les exercices de pratique). Cette permission prend fin lorsque le contenu est supprimé.
-- Nous **ne publions pas** Votre contenu, ne le partageons pas avec d'autres utilisateurs, ne le vendons pas et ne l'utilisons pas pour entraîner des modèles d'IA. Nous ne conservons jamais la photo complète; les parties conservées, et pour combien de temps, sont décrites dans la Politique de confidentialité.
-- Veuillez téléverser uniquement des devoirs. Avant de prendre une photo, évitez d'y inclure des visages, des noms complets, des adresses ou d'autres renseignements personnels. **Mentovia masque seulement la ligne où l'élève écrit son nom**; la photo sert uniquement à lire et à enseigner la page, et la photo complète n'est pas conservée (voir la Politique de confidentialité).
+- Nous **ne publions pas** Votre contenu, ne le partageons pas avec d'autres utilisateurs, ne le vendons pas et ne l'utilisons pas pour entraîner des modèles d'IA. Nous ne conservons jamais la photo complète sur nos serveurs, sauf si un adulte a choisi de la partager; les parties conservées, et pour combien de temps, sont décrites dans la Politique de confidentialité.
+- Veuillez téléverser uniquement des devoirs. Avant de prendre une photo, évitez d'y inclure des visages, des noms complets, des adresses ou d'autres renseignements personnels. **Mentovia masque seulement la ligne où l'élève écrit son nom**; la photo sert uniquement à lire et à enseigner la page ou, si un adulte a choisi de la partager, à corriger ce qui n'a pas fonctionné, et autrement nous ne conservons jamais la photo complète sur nos serveurs. Les photos d'une leçon non terminée restent uniquement sur votre appareil, jusqu'à la fin de la leçon ou pendant 7 jours; s'il y a plus de pratique à la fin, jusqu'à ce qu'elle soit terminée (voir la Politique de confidentialité).
 - En dehors des copies de révision privées et des pages de manuels partagées décrites dans la Politique de confidentialité, nous demanderons d'abord la permission des parents avant d'utiliser Votre contenu pour améliorer Mentovia.
 
 ## 6. Utilisation équitable
@@ -55,12 +55,12 @@ Vous acceptez de ne pas :
 - **Renouvellement automatique :** les abonnements se renouvellent automatiquement à la fin de chaque période au prix alors en vigueur, à moins que vous n'annuliez au moins 24 heures avant la fin de la période. Gérez ou annulez votre abonnement dans les paramètres d'abonnement de l'App Store ou Google Play. Après l'annulation, vous conservez l'accès jusqu'à la fin de la période payée.
 - **Les paiements et les remboursements** sont traités par Apple ou Google selon leurs propres règles. Les demandes de remboursement doivent être adressées à la boutique. Lorsque la loi de votre pays vous accorde des droits supplémentaires, ces droits s'appliquent.
 - **Modifications de prix :** si nous modifions le prix de votre forfait, la boutique vous en avisera à l'avance, comme ses règles l'exigent, et vous pourrez annuler avant que le nouveau prix s'applique.
-- **Pages chaque mois :** Basique comprend 30 pages de devoirs par mois et Plus 60, partagées par toute la famille. Ensuite, de nouvelles pages peuvent être numérisées de nouveau à partir de la prochaine réinitialisation mensuelle; l'application affiche la date. Une page reprise n'est pas comptée.
+- **Pages chaque mois :** Basique comprend 30 pages de devoirs par mois et Plus 60, partagées par toute la famille. L'essai gratuit comprend 15 pages de devoirs au total, quel que soit le forfait; les pages mensuelles commencent le premier jour payé. Ensuite, de nouvelles pages peuvent être numérisées de nouveau à partir de la prochaine réinitialisation mensuelle; l'application affiche la date. Une photo que nous ne pouvons pas lire n'est pas comptée, et exactement la même photo envoyée de nouveau dans l'heure ne l'est pas non plus.
 - Seuls les adultes peuvent acheter des abonnements, et uniquement à partir de l'espace parent de l'application.
 
 ## 8. Confidentialité
 
-La façon dont nous traitons les renseignements personnels, y compris ceux des élèves, est expliquée dans notre Politique de confidentialité. En bref : aucune publicité, aucune vente de données, aucun suivi entre applications, la photo complète n'est jamais conservée, et les parents peuvent consulter et supprimer les données de leur famille en tout temps.
+La façon dont nous traitons les renseignements personnels, y compris ceux des élèves, est expliquée dans notre Politique de confidentialité. En bref : aucune publicité, aucune vente de données, aucun suivi entre applications, la photo complète n'est jamais conservée sur nos serveurs sauf si un adulte a choisi de la partager, et les parents peuvent consulter et supprimer les données de leur famille en tout temps.
 
 ## 9. Notre application et notre contenu
 

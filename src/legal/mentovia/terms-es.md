@@ -1,6 +1,6 @@
 # Términos de uso de Mentovia
 
-**Última actualización:** 11 de diciembre de 2026 · Versión 2026-12-09
+**Última actualización:** 26 de diciembre de 2026 · Versión 2026-12-26
 
 ## 1. Quiénes somos
 
@@ -18,7 +18,7 @@ Estos Términos son un acuerdo entre nosotros y el padre, la madre o el tutor le
 ## 3. Qué es Mentovia y qué no es
 
 - Mentovia es una **herramienta de apoyo para practicar las tareas en casa**. Explica los ejercicios paso a paso a partir de una foto de la tarea y crea ejercicios de práctica similares.
-- **Profe Pluma es una asistente de inteligencia artificial, no una persona.** Las explicaciones, las voces y los ejercicios de práctica son generados por inteligencia artificial.
+- **Profe Pluma es una asistente de inteligencia artificial, no una persona.** Las tarjetas de ejercicio, sus dibujos, las respuestas con las que se revisan, las explicaciones, las voces y los ejercicios de práctica son generados por inteligencia artificial.
 - **La inteligencia artificial puede cometer errores.** Puede leer mal la letra o una foto, o explicar algo de una manera distinta a como lo enseña la escuela del estudiante. Le pedimos revisar las respuestas importantes y tomar al maestro y los materiales de la escuela como la referencia principal.
 - Mentovia está diseñada para **enseñar, no para entregar respuestas**: le pide al estudiante que lo intente primero y le da pistas antes de mostrar una solución. Mentovia no debe usarse para hacer trampa en exámenes, pruebas o trabajos que la escuela indique que deben hacerse sin ayuda.
 - Mentovia no pone calificaciones ni hace evaluaciones oficiales de un estudiante, y no constituye asesoría profesional, médica, psicológica ni legal.
@@ -33,8 +33,8 @@ Estos Términos son un acuerdo entre nosotros y el padre, la madre o el tutor le
 
 - **Usted conserva la propiedad** de todo lo que usted o el estudiante suban: fotos, texto y respuestas ("Su Contenido").
 - Usted nos otorga un **permiso limitado** para usar Su Contenido **únicamente para ofrecerle Mentovia** (por ejemplo, para leer el ejercicio y crear la explicación y los ejercicios de práctica). Este permiso termina cuando el contenido se elimina.
-- **No publicamos** Su Contenido, no lo compartimos con otros usuarios, no lo vendemos ni lo usamos para entrenar modelos de inteligencia artificial. Nunca guardamos la foto completa; las partes que se guardan, y por cuánto tiempo, se describen en la Política de privacidad.
-- Le pedimos subir solo tareas. Antes de tomar una foto, evite incluir rostros, nombres completos, direcciones u otros datos personales. **Mentovia cubre solo la línea donde el estudiante escribe su nombre**; la foto se usa solo para leer y enseñar la página, y la foto completa no se conserva (vea la Política de privacidad).
+- **No publicamos** Su Contenido, no lo compartimos con otros usuarios, no lo vendemos ni lo usamos para entrenar modelos de inteligencia artificial. Nunca guardamos la foto completa en nuestros servidores, a menos que una persona adulta haya elegido compartirla; las partes que se guardan, y por cuánto tiempo, se describen en la Política de privacidad.
+- Le pedimos subir solo tareas. Antes de tomar una foto, evite incluir rostros, nombres completos, direcciones u otros datos personales. **Mentovia cubre solo la línea donde el estudiante escribe su nombre**; la foto se usa solo para leer y enseñar la página o, si una persona adulta eligió compartirla, para arreglar lo que salió mal, y en los demás casos nunca guardamos la foto completa en nuestros servidores. Las fotos de una lección sin terminar se quedan solo en su dispositivo, hasta que se termine la lección o durante 7 días; si hay más práctica al final, hasta que se termine (vea la Política de privacidad).
 - Aparte de las copias de revisión privadas y de las páginas de libros compartidas que se describen en la Política de privacidad, pediremos permiso a los padres antes de usar Su Contenido para mejorar Mentovia.
 
 ## 6. Uso adecuado
@@ -55,12 +55,12 @@ Usted se compromete a no:
 - **Renovación automática:** las suscripciones se renuevan automáticamente al final de cada periodo al precio vigente en ese momento, a menos que usted cancele al menos 24 horas antes de que termine el periodo. Administre o cancele su suscripción en la configuración de suscripciones del App Store o de Google Play. Después de cancelar, usted conserva el acceso hasta el final del periodo pagado.
 - **Los pagos y los reembolsos** los gestionan Apple o Google conforme a sus propias reglas. Las solicitudes de reembolso se hacen a la tienda. Cuando la ley de su país le otorgue derechos adicionales, esos derechos se aplican.
 - **Cambios de precio:** si cambiamos el precio de su plan, la tienda le avisará con anticipación según lo exijan sus reglas, y usted podrá cancelar antes de que se aplique el nuevo precio.
-- **Páginas cada mes:** Básico incluye 30 páginas de tarea al mes y Plus 60, compartidas por toda la familia. Después, se pueden escanear páginas nuevas otra vez a partir del siguiente reinicio mensual; la aplicación muestra la fecha. Una página que se vuelve a tomar no se suma al total.
+- **Páginas cada mes:** Básico incluye 30 páginas de tarea al mes y Plus 60, compartidas por toda la familia. La prueba gratuita incluye 15 páginas de tarea en total, con cualquiera de los planes; las páginas mensuales empiezan el primer día de pago. Después, se pueden escanear páginas nuevas otra vez a partir del siguiente reinicio mensual; la aplicación muestra la fecha. Una foto que no podemos leer no se suma al total, y tampoco exactamente la misma foto enviada otra vez dentro de una hora.
 - Solo las personas adultas pueden comprar suscripciones, y solo desde el área de padres de la aplicación.
 
 ## 8. Privacidad
 
-La forma en que tratamos la información personal, incluida la información de los estudiantes, se explica en nuestra Política de privacidad. En resumen: sin anuncios, sin venta de datos, sin rastreo entre aplicaciones, nunca guardamos la foto completa, y los padres pueden ver y eliminar los datos de su familia en cualquier momento.
+La forma en que tratamos la información personal, incluida la información de los estudiantes, se explica en nuestra Política de privacidad. En resumen: sin anuncios, sin venta de datos, sin rastreo entre aplicaciones, nunca guardamos la foto completa en nuestros servidores a menos que una persona adulta haya elegido compartirla, y los padres pueden ver y eliminar los datos de su familia en cualquier momento.
 
 ## 9. Nuestra aplicación y nuestro contenido
 
