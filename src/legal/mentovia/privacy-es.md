@@ -1,6 +1,6 @@
 # Política de privacidad de Mentovia
 
-**Última actualización:** [RELEASE-DATE] · Versión [RELEASE-DATE]
+**Última actualización:** 26 de diciembre de 2026 · Versión 2026-12-26
 
 ## 1. En resumen
 

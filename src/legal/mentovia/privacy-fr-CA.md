@@ -1,6 +1,6 @@
 # Politique de confidentialité de Mentovia
 
-**Dernière mise à jour :** [RELEASE-DATE] · Version [RELEASE-DATE]
+**Dernière mise à jour :** 26 décembre 2026 · Version 2026-12-26
 
 ## 1. En bref
 

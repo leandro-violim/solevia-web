@@ -1,6 +1,6 @@
 # Mentovia Terms of Use
 
-**Last updated:** [RELEASE-DATE] · Version [RELEASE-DATE]
+**Last updated:** December 26, 2026 · Version 2026-12-26
 
 ## 1. Who we are
 

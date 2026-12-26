@@ -1,6 +1,6 @@
 # Mentovia Privacy Policy
 
-**Last updated:** [RELEASE-DATE] · Version [RELEASE-DATE]
+**Last updated:** December 26, 2026 · Version 2026-12-26
 
 ## 1. The short version
 

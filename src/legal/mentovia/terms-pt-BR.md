@@ -1,6 +1,6 @@
 # Termos de Uso do Mentovia
 
-**Última atualização:** [RELEASE-DATE] · Versão [RELEASE-DATE]
+**Última atualização:** 26 de dezembro de 2026 · Versão 2026-12-26
 
 ## 1. Quem somos
 
